@@ -4,7 +4,7 @@ Saída em social-flyseg/<pasta>/: slideN.html/.jpg, carrossel.pdf, resumo.html/.
 story.html/.jpg, reelN.html/.jpg, reel-capa.jpg, reel.mp4, previa.jpg.
 Uso: python3 gerar_semana.py
 """
-import asyncio, pathlib, re, subprocess, sys
+import asyncio, pathlib, re, subprocess, sys, zlib
 from playwright.async_api import async_playwright
 from PIL import Image
 
@@ -160,7 +160,13 @@ def video(d, n, seg=4.4, tr=0.5):
     ins, filt = [], []
     for i in range(1, n + 1):
         ins += ["-loop", "1", "-t", str(seg), "-framerate", "30", "-i", str(d / f"reel{i}.jpg")]
-    ins += ["-f", "lavfi", "-t", "30", "-i", "anullsrc=channel_layout=stereo:sample_rate=44100"]
+    # trilha instrumental original (trilha.py), com semente pela pasta para variar entre posts
+    total = seg * n - tr * (n - 1)
+    semente = zlib.crc32(d.name.encode()) % 16
+    wav = d / "trilha.wav"
+    subprocess.run([sys.executable, str(AQUI / "trilha.py"), str(wav), f"{total:.2f}", str(semente)], check=True)
+    ins += ["-i", str(wav)]
+    filt.append(f"[{n}:a]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100[aud]")
     for i in range(n):
         filt.append(f"[{i}:v]scale=1080:1920,setsar=1,format=yuv420p,fps=30[v{i}]")
     prev, off = "v0", 0.0
@@ -169,12 +175,12 @@ def video(d, n, seg=4.4, tr=0.5):
         out = f"x{i}"
         filt.append(f"[{prev}][v{i}]xfade=transition=fade:duration={tr}:offset={off:.2f}[{out}]")
         prev = out
-    total = seg * n - tr * (n - 1)
     cmd = ["ffmpeg", "-y", "-loglevel", "error", *ins, "-filter_complex", ";".join(filt),
-           "-map", f"[{prev}]", "-map", f"{n}:a", "-t", f"{total:.2f}",
+           "-map", f"[{prev}]", "-map", "[aud]", "-t", f"{total:.2f}",
            "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", "30",
-           "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(d / "reel.mp4")]
+           "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", str(d / "reel.mp4")]
     subprocess.run(cmd, check=True)
+    wav.unlink(missing_ok=True)
 
 def previa(d, n):
     ims = [Image.open(d / f"slide{i}.jpg") for i in range(1, n + 1)]
