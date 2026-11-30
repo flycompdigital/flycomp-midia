@@ -103,7 +103,7 @@ def foot(i, n, arraste=False):
     right = '<span style="color:#111827;font-weight:600">Arraste →</span>' if arraste else ''
     return f'<div class="foot"><span><strong>FlyComp Digital</strong> · {i}/{n}</span>{right}</div>'
 
-def telas(p):
+def telas(p, cta="Fale com a gente pelo direct."):
     """Conteúdo das 5 telas, sem moldura (usado no carrossel e no Reels)."""
     t1 = f'''<img class="logo" src="{LOGO}"><div style="height:40px"></div><div class="ic">{svg(p["icon"])}</div><div style="height:48px"></div>
 <div class="k">{p["kicker"]}</div><div style="height:28px"></div>
@@ -120,12 +120,12 @@ def telas(p):
 <div class="fly"><h3>Vision XDR by Vigilant</h3><p>Monitoramento e resposta 24h em todas as máquinas. Analisa o comportamento, não só vírus conhecidos, e integra com o que você já tem.</p></div>
 <div class="fly"><h3>Vision MDR</h3><p>Analista da FlyComp que responde e corrige o incidente. Inclui diagnóstico e teste de invasão com a Thallium Security.</p></div>
 <p style="font-size:27px;line-height:1.4;color:#4B5563">Time com atuação no Muralha Paulista (SSP-SP), no Disque Denúncia 181 e na segurança da PMESP.</p>
-<div class="cta">Teste grátis do Vision XDR. Fale com a gente pelo direct.</div></div>'''
+<div class="cta">Teste grátis do Vision XDR. {cta}</div></div>'''
     return [t1, t2, t3, t4, t5]
 
-def carrossel(p):
+def carrossel(p, cta="Fale com a gente pelo direct."):
     out = []
-    for i, c in enumerate(telas(p), 1):
+    for i, c in enumerate(telas(p, cta), 1):
         out.append(page(1080, 1350, f'<div style="position:absolute;left:96px;right:96px;top:88px;bottom:150px;display:flex;flex-direction:column;justify-content:center"><div>{c}</div></div>{foot(i, 5, arraste=(i == 1))}'))
     return out
 
@@ -169,6 +169,8 @@ async def main():
             jobs = []
             for i, h in enumerate(carrossel(p), 1): jobs.append((f"html/slide{i}.html", h, f"slide{i}.jpg", 1080, 1350))
             for i, h in enumerate(reel(p), 1): jobs.append((f"html/reel{i}.html", h, f"reel-telas/reel{i}.jpg", 1080, 1920))
+            jobs.append(("html/slide5-facebook.html", carrossel(p, "Fale com a gente por mensagem.")[4], "slide5-facebook.jpg", 1080, 1350))
+            jobs.append(("html/slide5-linkedin.html", carrossel(p, "WhatsApp <span style=\"white-space:nowrap\">(11) 4283-7330</span> ou flycomp.digital")[4], "slide5-linkedin.jpg", 1080, 1350))
             jobs.append(("html/resumo.html", resumo(p), "resumo.jpg", 1080, 1350))
             jobs.append(("html/story.html", story(p), "story.jpg", 1080, 1920))
             for hp, h, out, w, hh in jobs:
