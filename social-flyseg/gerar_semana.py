@@ -83,7 +83,7 @@ STORY = BASE + """body{width:1080px;height:1920px}
 .w{left:80px;right:80px;top:265px;bottom:385px;justify-content:center}
 .logo{width:220px;margin-bottom:34px}
 .eb{font-size:32px;margin-bottom:20px}
-h1{font-size:80px;margin-bottom:30px}
+h1{font-size:72px;margin-bottom:26px}
 .pt{font-family:'Inter Display';font-weight:800;font-size:42px;margin-bottom:20px}
 ol{gap:18px;margin-bottom:34px}ol li{gap:24px;font-size:38px}ol li b{width:62px;height:62px;font-size:32px}
 .band{padding:32px 36px}
