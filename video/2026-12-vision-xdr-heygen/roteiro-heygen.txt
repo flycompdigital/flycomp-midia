@@ -1,0 +1,58 @@
+ROTEIRO — VISION XDR BY VIGILANT E VISION XDR + MDR | FLYCOMP DIGITAL | 45 SEGUNDOS
+
+Formato: vídeo vertical 9:16 (Reels, Stories e impulsionamento). Se quiser a versão do LinkedIn, gerar também em 16:9 com o mesmo roteiro.
+Duração: aproximadamente 45 segundos
+Idioma: português do Brasil (pt-BR)
+Apresentador: avatar já criado, voz em português do Brasil, tom seguro, direto e próximo de dono de empresa; sem tom de medo nem de alarme
+Estilo: tecnológico e limpo, motion graphics nas cores da Vision (fundo azul-noite #0b1220, azul #0b6fb8, ciano #38bdf8, destaque âmbar #ffb020, texto claro #f2f5fa)
+
+ASSETS ANEXADOS (usar exatamente estes arquivos, sem redesenhar):
+- vision-logo.png: logo VISION (texto claro: usar sobre fundo escuro).
+- flycomp-logo.png: logo da FlyComp Digital (versão negativa: usar sobre fundo escuro).
+- qrcode-whatsapp.png: QR code que abre o WhatsApp comercial (11) 4283-7330. Mostrar inteiro, reto, com a borda branca, grande e parado por pelo menos 3 segundos. Não recortar, distorcer nem animar.
+
+GLOSSÁRIO DE PRONÚNCIA (Brand Glossary):
+XDR = éks-dê-érre
+MDR = ême-dê-érre
+Vigilant = Víjilant
+FlyComp = Flái-Cómp
+FlyCompers = Flái-Cómpers
+xdr.vision = éks-dê-érre ponto vísion
+
+CENA 1 — GANCHO | 0–6s
+NARRAÇÃO: Um clique errado de um funcionário pode parar a sua empresa por dias. E o antivírus nem sempre percebe.
+TEXTOS NA TELA: 1 clique. Dias parado.
+VISUAL: Motion graphics: tela de computador com um e-mail sendo aberto e um alerta vermelho discreto se espalhando para outras máquinas. Sem caveiras, hackers encapuzados ou logos de outras marcas.
+
+CENA 2 — O QUE É | 6–16s
+NARRAÇÃO: O Vision XDR by Vigilant protege todas as máquinas da empresa analisando o comportamento, não só o que já é conhecido. E uma equipe acompanha os alertas graves vinte e quatro horas por dia.
+TEXTOS NA TELA: Vision XDR by Vigilant / Detecta pelo comportamento / Alertas graves acompanhados 24h
+VISUAL: Apresentador em plano médio, com o rosto livre. Ao lado, ícones de computadores e servidores ligados a um escudo, acendendo em sequência. Logo VISION no topo.
+
+CENA 3 — COM MDR | 16–26s
+NARRAÇÃO: Com o Vision XDR mais MDR, você ainda tem um analista dedicado que corrige ou indica a correção. Primeira resposta em até uma hora e ameaça crítica contida em até seis horas.
+TEXTOS NA TELA: Vision XDR + MDR / Analista dedicado / Resposta em até 1h / Ameaça crítica contida em até 6h
+VISUAL: Dois cartões com borda ciano aparecendo conforme a fala: "1h" e "6h" em destaque âmbar.
+
+CENA 4 — QUEM ENTREGA | 26–35s
+NARRAÇÃO: Quem entrega são os FlyCompers, do time que fez a Muralha Paulista e o Disque Denúncia cento e oitenta e um. E quanto mais máquinas, menor o valor por máquina.
+TEXTOS NA TELA: Muralha Paulista · Disque Denúncia 181 / Quanto mais máquinas, menor o valor por máquina
+VISUAL: Logo da FlyComp Digital. Os dois nomes de projeto em texto simples, sem brasões, fardas ou viaturas. Uma barra que diminui conforme o número de máquinas cresce.
+
+CENA 5 — CONVITE | 35–45s
+NARRAÇÃO: Teste grátis em até vinte máquinas por quinze dias, no seu ambiente, sem compromisso. Chame a gente no WhatsApp.
+TEXTOS NA TELA: Teste grátis: até 20 máquinas por 15 dias / WhatsApp (11) 4283-7330 / xdr.vision
+VISUAL: QR code literal, grande e parado por pelo menos 3 segundos, com "(11) 4283-7330" e "xdr.vision" abaixo. Logos VISION e FlyComp Digital no rodapé.
+RODAPÉ FIXO NESTA CENA (texto pequeno): FlyComp Digital, uma empresa do Ecossistema FlyGroup.
+
+O QUE NÃO DIZER NEM MOSTRAR:
+- "by Vigilant" no Vision MDR: o MDR é da FlyComp. O "by Vigilant" vale só para o Vision XDR.
+- Preço fechado, desconto em porcentagem ou NDR.
+- LGPD.
+- E-mail de suporte ou qualquer outro contato além do WhatsApp (11) 4283-7330 e de xdr.vision.
+- Promessa de "100% de proteção" ou "nunca mais será atacado".
+- Nome, logo ou produto de concorrentes; hackers encapuzados, caveiras, telas de terror.
+- Fardas, viaturas, brasões ou símbolos da polícia e do governo.
+- "SÓ HOJE" ou qualquer urgência falsa.
+
+LEGENDAS: ativar legendas automáticas em pt-BR, revisar a grafia de Vision XDR, MDR, Vigilant, FlyCompers e xdr.vision antes de exportar.
