@@ -7,6 +7,7 @@ I={
 "handshake":'<path d="m11 17 2 2a1 1 0 1 0 3-3"/><path d="m14 14 2.5 2.5a1 1 0 1 0 3-3l-3.88-3.88a3 3 0 0 0-4.24 0l-.88.88a1 1 0 1 1-3-3l2.81-2.81a5.79 5.79 0 0 1 7.06-.87l.47.28a2 2 0 0 0 1.42.25L21 4"/><path d="m21 3 1 11h-2"/><path d="M3 3 2 14l6.5 6.5a1 1 0 1 0 3-3"/><path d="M3 4h8"/>',
 "shield":'<path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/>',
 "chat":'<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>',
+"heart":'<path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/>',
 }
 def svg(k,size,color): return f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="{color}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{I[k]}</svg>'
 D=[
@@ -14,6 +15,7 @@ D=[
 ("vizinhos","users","Raio de <span>500 m</span>","Cada participante vê as câmeras compartilhadas perto do seu endereço.",["Moradores, comércios e condomínios juntos","A rede cresce a cada câmera nova","A rua inteira acompanha junto"]),
 ("forcas-de-seguranca","shield","Forças de <span>segurança</span>","As polícias e a Guarda Civil que aderirem veem as ocorrências no painel delas, sem custo.",["Cada comando vê só a sua área","Todo acesso fica registrado","Integração com o Muralha Paulista e o Smart Sampa"]),
 ("integradores","handshake","Para <span>integradores</span>","Sistema e hardware white label com a sua marca.",["MWL.camera: o sistema","ODL.camera: o hardware","Você fica com o cliente e com a receita"]),
+("apep","heart","Parte do lucro vai para a <span>APEP Brasil</span>","Associação Poder Emana do Povo: associação civil sem fins lucrativos e apartidária que fiscaliza a gestão pública com dados auditáveis.",["Parte do lucro do MWL.camera e do ODL.camera é doada à APEP","É o povo pelo povo","Saiba mais em apepbrasil.org"]),
 ("contato","chat","Fale com <span>a gente</span>","Quer a sua rua na rede? Encontre um integrador perto de você.",["Direct aqui do Instagram","WhatsApp (11) 4283-7330","mwl.camera"]),
 ]
 CAPA="""<!doctype html><html><head><meta charset="utf-8"><style>*{margin:0}body{width:1080px;height:1920px;background:radial-gradient(70% 45% at 50% 50%,#1e3a8a 0%,#0b1120 70%);display:flex;align-items:center;justify-content:center}
