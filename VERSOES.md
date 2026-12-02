@@ -6,13 +6,13 @@ Para mudar a versão de um folder: edite a regra `.versao::after` no `<style>` d
 
 | Material | Pasta | Versão atual | O que mudou |
 |---|---|---|---|
-| Vision XDR | folders/vision-xdr | v1 · 30/11/2026 | Primeira versão numerada |
-| Vision XDR para centrais (1 e 2 por folha) | folders/vision-xdr-centrais | v1 · 30/11/2026 | Primeira versão numerada |
-| Vision MDR | folders/vision-mdr | v1 · 30/11/2026 | Primeira versão numerada |
-| Vision SOC Digital | folders/vision-soc-digital | v1 · 30/11/2026 | Primeira versão numerada; rodapé em 6,4 pt para caber numa linha |
-| Infraestrutura | folders/infraestrutura | v1 · 30/11/2026 | Primeira versão numerada |
+| Vision XDR | folders/vision-xdr | v2 · 02/12/2026 | Identidade Vigilant: logo Vigilant em destaque, Vision XDR by Vigilant, fonte Sora, cores e selo Enterprise |
+| Vision XDR para centrais (1 e 2 por folha) | folders/vision-xdr-centrais | v2 · 02/12/2026 | Identidade Vigilant (igual ao Vision XDR); PDF de 2 por folha refeito |
+| Vision MDR | folders/vision-mdr | v2 · 02/12/2026 | Quadro do Vision XDR + MDR em azul Vigilant com o logo da Vigilant |
+| Vision SOC Digital | folders/vision-soc-digital | v2 · 02/12/2026 | Quadro "Como se encaixa" em azul Vigilant com o logo da Vigilant |
+| Infraestrutura | folders/infraestrutura | v2 · 02/12/2026 | Quadro "Quer somar segurança?" em azul Vigilant com o logo da Vigilant |
 | Consultoria de Liderança | folders/consultoria-lideranca | v1 · 30/11/2026 | Primeira versão numerada |
-| Ecossistema FlyGroup (portfólio) | folders/portfolio-completo | v1 · 30/11/2026 | Primeira versão numerada; doação à APEP no rodapé da página 2 |
+| Ecossistema FlyGroup (portfólio) | folders/portfolio-completo | v2 · 02/12/2026 | Logo da Vigilant no bloco Linha Vision de cibersegurança |
 | MWL.camera e MWL + ODL integrador | folders/mwl (cópias do mwlsegbr) | v1 · 30/11/2026 | Primeira versão numerada; doação à APEP |
 | Olho de Lince (ODL) | odl/folder-cliente | v1 · 30/11/2026 | Primeira versão numerada; doação à APEP |
 | Programa Vizinhança Segura FlySeg | flyseg-materiais/folder-pvs | v1 · 30/11/2026 | Primeira versão numerada |
