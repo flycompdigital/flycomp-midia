@@ -12,7 +12,7 @@ Para mudar a versão de um folder: edite a regra `.versao::after` no `<style>` d
 | Vision SOC Digital | folders/vision-soc-digital | v2 · 02/12/2026 | Quadro "Como se encaixa" em azul Vigilant com o logo da Vigilant |
 | Infraestrutura | folders/infraestrutura | v2 · 02/12/2026 | Quadro "Quer somar segurança?" em azul Vigilant com o logo da Vigilant |
 | Consultoria de Liderança | folders/consultoria-lideranca | v1 · 30/11/2026 | Primeira versão numerada |
-| Ecossistema FlyGroup (portfólio) | folders/portfolio-completo | v2 · 02/12/2026 | Logo da Vigilant no bloco Linha Vision de cibersegurança |
+| Ecossistema FlyGroup (portfólio) | folders/portfolio-completo | v2 · 02/12/2026 | Crédito "Vision XDR com tecnologia Vigilant" (com o logo) no rodapé do bloco Linha Vision |
 | MWL.camera e MWL + ODL integrador | folders/mwl (cópias do mwlsegbr) | v1 · 30/11/2026 | Primeira versão numerada; doação à APEP |
 | Olho de Lince (ODL) | odl/folder-cliente | v1 · 30/11/2026 | Primeira versão numerada; doação à APEP |
 | Programa Vizinhança Segura FlySeg | flyseg-materiais/folder-pvs | v1 · 30/11/2026 | Primeira versão numerada |
