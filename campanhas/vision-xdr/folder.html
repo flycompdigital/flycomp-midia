@@ -1,0 +1,111 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><style>
+@page{size:A4;margin:0}*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:210mm}body{font-family:Inter,Arial,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always}
+.pg:last-child{page-break-after:auto}
+h1,h2,h3,.big,.pl b,.t b{font-family:Sora,Arial,sans-serif}
+.marca{display:flex;justify-content:space-between;align-items:flex-start}
+.marca .vg{height:11mm;display:block}.marca .nome{font-family:Sora;font-weight:800;font-size:13pt;color:#F0F3FF;margin-top:2.2mm}.marca .nome span{font-weight:500;font-size:10pt;color:#2FB9F5}
+.parc{display:flex;align-items:center;gap:3mm}.parc .fc{height:10mm;display:block}.parc small{display:block;font-size:6.6pt;color:#A9B4C6;text-align:right;margin-top:.8mm}.parc .selo{height:15mm}
+/* página 1 */
+.p1{background:radial-gradient(110% 80% at 100% 0%,#11243A 0%,#0A1628 62%);color:#F0F3FF;padding:12mm 14mm}
+.radar{position:absolute;right:-30mm;top:40mm;width:120mm;height:120mm;border-radius:50%;border:1px solid rgba(47,185,245,.18);box-shadow:0 0 0 14mm rgba(47,185,245,.04),0 0 0 28mm rgba(47,185,245,.03)}
+.radar::after{content:"";position:absolute;inset:30mm;border-radius:50%;border:1px solid rgba(47,185,245,.25)}
+.p1 h1{font-weight:800;font-size:31pt;line-height:1.08;letter-spacing:-.6px;margin-top:16mm;max-width:150mm;position:relative}
+.p1 h1 span{color:#2FB9F5}
+.p1 .lead{font-size:11.5pt;line-height:1.5;color:#DADEF7;margin-top:6mm;max-width:160mm;position:relative}
+.nums{display:flex;gap:6mm;margin-top:10mm;position:relative}
+.nums>div{flex:1;border-top:.5mm solid #1E3653;padding-top:3.5mm}
+.big{font-weight:800;font-size:18pt;white-space:nowrap;color:#FFB020}.nums .az .big{color:#2FB9F5}
+.nums p{font-size:8.6pt;line-height:1.4;color:#A9B4C6;margin-top:1.5mm}
+.tres{display:flex;gap:4.5mm;margin-top:10mm;position:relative}
+.tres>div{flex:1;background:rgba(255,255,255,.05);border:1px solid #1E3653;border-radius:4mm;padding:5mm}
+.tres .n{font-family:Sora;font-weight:800;font-size:16pt;color:#2FB9F5}
+.tres h3{font-size:12.5pt;font-weight:800;margin:1.5mm 0 1.5mm}.tres p{font-size:8.8pt;line-height:1.45;color:#A9B4C6}
+.teste{position:absolute;left:14mm;right:14mm;bottom:19mm;background:#2FB9F5;color:#0A1628;border-radius:5mm;padding:6mm;display:flex;gap:7mm;align-items:center}
+.teste img{width:30mm;height:30mm;background:#fff;border-radius:2.5mm;padding:1.5mm}
+.teste h2{font-size:17pt;font-weight:800;line-height:1.15}.teste p{font-size:9.6pt;margin-top:2mm;line-height:1.4}.teste b.u{display:block;font-family:Sora;font-size:14pt;margin-top:2mm}
+.rod{position:absolute;left:14mm;right:14mm;bottom:7mm;display:flex;justify-content:space-between;font-size:7pt;color:#7F8AA3}
+/* página 2 */
+.p2{background:#F0F3FF;color:#11243A}
+.faixa{background:radial-gradient(110% 160% at 100% 0%,#11243A 0%,#0A1628 62%);padding:9mm 14mm 8mm}
+.p2 .corpo{padding:7mm 14mm 0}
+.k{font-size:7.6pt;font-weight:800;letter-spacing:1.6px;color:#2FB9F5;text-transform:uppercase}
+.p2 h2{font-size:15pt;font-weight:800;margin:1mm 0 3.5mm}
+table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;border-radius:3.5mm;overflow:hidden;border:1px solid #DADEF7;font-size:8.6pt}
+th{background:#11243A;color:#F0F3FF;text-align:left;padding:2.6mm 3.5mm;font-weight:700}th.c{text-align:center;width:28mm}th.c.m{color:#2FB9F5}
+td{padding:2.2mm 3.5mm;border-top:1px solid #EEF1FA;line-height:1.35}td.c{text-align:center;font-weight:700}td.n{color:#8A94A8;font-weight:500}
+tr.pr td{background:#F7F8FE;font-weight:700}tr.pr td.c{font-family:Sora;font-size:13pt;font-weight:800;color:#11243A}
+.dp{display:inline-block;margin-top:2.5mm;font-size:7.8pt;font-weight:800;background:#FFB020;color:#0A1628;border-radius:99px;padding:.9mm 3mm}
+.duas{display:flex;gap:4.5mm;margin-top:2mm}
+.duas>div{flex:1;background:#11243A;color:#F0F3FF;border-radius:4mm;padding:4.5mm 5mm}
+.duas .t b{display:block;font-weight:800;font-size:17pt;color:#2FB9F5}.duas .t span{font-size:10pt;font-weight:700}
+.duas p{font-size:8.6pt;line-height:1.4;color:#DADEF7;margin-top:1.5mm}
+.cases{display:flex;gap:4mm;margin-top:2mm}
+.cases>div{flex:1;background:#fff;border-radius:3.5mm;padding:4mm;border-top:1.2mm solid #FFB020}
+.cases .o{font-size:7pt;font-weight:800;color:#B45309;letter-spacing:1px}.cases b{display:block;font-family:Sora;font-size:11pt;margin:1mm 0}.cases p{font-size:8pt;line-height:1.4;color:#4A5568}
+.tec{font-size:8pt;line-height:1.5;color:#33404F;margin-top:4.5mm}.tec b{color:#11243A}
+.fim{position:absolute;left:14mm;right:14mm;bottom:16mm;background:#11243A;color:#F0F3FF;border-radius:5mm;padding:5mm 6mm;display:flex;align-items:center;gap:6mm}
+.fim .fc{height:12mm}.fim .tx{flex:1}.fim .tx b{font-family:Sora;font-size:15pt;color:#2FB9F5;display:block}.fim .tx p{font-size:8.6pt;line-height:1.45;color:#DADEF7;margin-top:1mm}
+.fim .qr{width:24mm;height:24mm;background:#fff;border-radius:2mm;padding:1.2mm}
+.p2 .rod{color:#6B7686}
+.fim{position:relative;left:auto;right:auto;bottom:auto;margin:5mm 14mm 0}td{padding:1.7mm 3.5mm}th{padding:2.2mm 3.5mm}.p2 h2{margin:.8mm 0 2.6mm}.p2 .corpo{padding-top:6mm}.duas>div{padding:3.6mm 5mm}.cases>div{padding:3.4mm 4mm}.tec{margin-top:3.5mm}
+/* versão do material: mude só aqui e gere o PDF de novo */
+.versao::after{content:"v2 · 02/12/2026"}
+</style></head><body>
+
+<section class="pg p1"><div class="radar"></div>
+ <div class="marca"><div><img class="vg" src="vigilant-branco.png" alt="Vigilant"><div class="nome">Vision XDR <span>by Vigilant</span></div></div>
+  <div class="parc"><div><img class="fc" src="flycomp-negativo.png" alt="FlyComp Digital"><small>Parceiro Enterprise</small></div><img class="selo" src="selo-enterprise-vigilant.png" alt="Vigilant Partner Program Enterprise"></div></div>
+ <h1>Sua empresa vigiada 24 horas. E o invasor <span>barrado na hora.</span></h1>
+ <p class="lead">O Vision XDR é uma central de monitoramento que nunca dorme, só que para os computadores, os servidores e a rede da sua empresa.</p>
+ <div class="nums">
+  <div><div class="big">11 meses</div><p>é o tempo que uma empresa pouco preparada pode levar para perceber que foi invadida.¹</p></div>
+  <div><div class="big">R$ 6,75 milhões</div><p>é o custo médio de um ataque bem-sucedido a uma empresa no Brasil.²</p></div>
+  <div class="az"><div class="big">R$ 99</div><p>por dispositivo, por mês, é quanto custa proteger com o Vision XDR.</p></div>
+ </div>
+ <div class="tres">
+  <div><div class="n">1</div><h3>Enxerga</h3><p>Vigia computadores, servidores e rede ao mesmo tempo, 24 horas por dia.</p></div>
+  <div><div class="n">2</div><h3>Reage</h3><p>Bloqueia e isola a ameaça sozinho, com inteligência artificial, e avisa os responsáveis.</p></div>
+  <div><div class="n">3</div><h3>Explica</h3><p>Conta o que aconteceu em linguagem simples e guarda o histórico.</p></div>
+ </div>
+ <div class="teste"><img src="qr-xdr.svg" alt="QR xdr.vision"><div><h2>Teste grátis na sua empresa por 15 dias</h2><p>Em até 20 dispositivos, sem compromisso. Aponte a câmera do celular ou acesse:</p><b class="u">xdr.vision</b></div></div>
+ <div class="rod"><span>¹ Vigilant · ² IBM (brasil.newsroom.ibm.com) · <span class="versao"></span></span><span>WhatsApp (11) 4283-7330</span></div>
+</section>
+
+<section class="pg p2">
+ <div class="faixa"><div class="marca"><div><img class="vg" src="vigilant-branco.png" alt="Vigilant" style="height:9mm"><div class="nome" style="font-size:11.5pt">Vision XDR <span>by Vigilant</span></div></div>
+  <div class="parc"><div><img class="fc" src="flycomp-negativo.png" alt="FlyComp Digital"><small>Parceiro Enterprise</small></div><img class="selo" src="selo-enterprise-vigilant.png" alt="Vigilant Partner Program Enterprise"></div></div></div>
+ <div class="corpo">
+  <div class="k">Planos</div><h2>Duas formas de contratar</h2>
+  <table>
+   <tr><th>O que está incluído</th><th class="c">Vision XDR</th><th class="c m">Vision XDR + MDR</th></tr>
+   <tr><td>Vigilância contínua de computadores, servidores e rede</td><td class="c">Sim</td><td class="c">Sim</td></tr>
+   <tr><td>Bloqueio automático de ameaças com inteligência artificial</td><td class="c">Sim</td><td class="c">Sim</td></tr>
+   <tr><td>Painel com alertas, pontos fracos e histórico</td><td class="c">Sim</td><td class="c">Sim</td></tr>
+   <tr><td>Alertas graves acompanhados pela central de segurança da Vigilant</td><td class="c">Sim</td><td class="c">Sim</td></tr>
+   <tr><td>Analistas de plantão 24 horas, 7 dias por semana</td><td class="c n">Não incluso</td><td class="c">Sim</td></tr>
+   <tr><td>Primeira resposta em até 1 hora; ameaça crítica contida em até 6 horas</td><td class="c n">Não incluso</td><td class="c">Sim</td></tr>
+   <tr><td>Especialistas corrigem o incidente ou indicam a correção</td><td class="c n">Não incluso</td><td class="c">Sim</td></tr>
+   <tr class="pr"><td>Por dispositivo, por mês</td><td class="c">R$ 99</td><td class="c">R$ 159</td></tr>
+  </table>
+  <span class="dp">Desconto progressivo: quanto mais dispositivos, menor o valor por dispositivo</span>
+
+  <div class="k" style="margin-top:4.5mm">Teste antes de decidir</div><h2>Veja funcionando na sua empresa</h2>
+  <div class="duas">
+   <div><div class="t"><b>15 dias</b><span>Vision XDR</span></div><p>Grátis, em até 20 dispositivos, com vigilância e bloqueio automático.</p></div>
+   <div><div class="t"><b>Até 30 dias</b><span>Com monitoramento avançado da rede</span></div><p>Gratuito quando a sua equipe executa os requisitos de implantação.</p></div>
+  </div>
+
+  <div class="k" style="margin-top:4.5mm">Quem entrega: os FlyCompers</div><h2>Certificados e testados na segurança pública de São Paulo</h2>
+  <div class="cases">
+   <div><div class="o">SSP-SP</div><b>Muralha Paulista</b><p>Monitoramento da Secretaria da Segurança Pública.</p></div>
+   <div><div class="o">CICC</div><b>Disque Denúncia 181</b><p>Canal do Centro Integrado de Comando e Controle.</p></div>
+   <div><div class="o">PMESP</div><b>Cibersegurança da Polícia Militar</b><p>Por 2 anos, o maior case da Cisco Brasil com a solução IronPort.</p></div>
+  </div>
+  <p class="tec"><b>Tecnologia brasileira e premiada:</b> a plataforma é da Vigilant, reconhecida pelo Ministério da Defesa como Empresa Estratégica de Defesa, Top 5 no Ranking 100 Open Startups e Startup do Ano no Prêmio CCB. <b>Quem já usa:</b> Camil, Unimed, Soprano, Eztec, NBA, Würth, Itaipu Parquetec, Prefeitura de Bertioga e Faculdade Santa Marcelina.</p>
+ </div>
+ <div class="fim"><img class="fc" src="flycomp-negativo.png" alt="FlyComp Digital"><div class="tx"><b>xdr.vision</b><p>WhatsApp (11) 4283-7330<br>FlyComp Digital, uma empresa do Ecossistema FlyGroup · Parceiro Enterprise Vigilant</p></div><img class="qr" src="qr-xdr.svg" alt="QR xdr.vision"></div>
+ <div class="rod"><span>Preços de lista.</span><span class="versao"></span></div>
+</section>
+</body></html>

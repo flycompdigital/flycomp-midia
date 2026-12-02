@@ -16,4 +16,5 @@ Para mudar a versão de um folder: edite a regra `.versao::after` no `<style>` d
 | MWL.camera e MWL + ODL integrador | folders/mwl (cópias do mwlsegbr) | v1 · 30/11/2026 | Primeira versão numerada; doação à APEP |
 | Olho de Lince (ODL) | odl/folder-cliente | v1 · 30/11/2026 | Primeira versão numerada; doação à APEP |
 | Programa Vizinhança Segura FlySeg | flyseg-materiais/folder-pvs | v1 · 30/11/2026 | Primeira versão numerada |
-| Folders de campanha XDR e MDR | campanhas/vision-xdr, campanhas/vision-mdr | v1 · 30/11/2026 | Primeira versão numerada (carimbo) |
+| Folder de campanha XDR | campanhas/vision-xdr | v2 · 02/12/2026 | Refeito em HTML (folder.html) com a identidade Vigilant; a versão sai no rodapé, sem carimbo |
+| Folder de campanha MDR | campanhas/vision-mdr | v1 · 30/11/2026 | Primeira versão numerada (carimbo) |
