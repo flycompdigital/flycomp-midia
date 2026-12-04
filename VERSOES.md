@@ -14,6 +14,6 @@ Para mudar a versão de um folder: edite a regra `.versao::after` no `<style>` d
 | Consultoria de Liderança | folders/consultoria-lideranca | v1 · 30/11/2026 | Primeira versão numerada |
 | Ecossistema FlyGroup (portfólio) | folders/portfolio-completo | v2 · 02/12/2026 | Crédito "Vision XDR com tecnologia Vigilant" (com o logo) no rodapé do bloco Linha Vision |
 | MWL.camera e MWL + ODL integrador | folders/mwl (cópias do mwlsegbr) | v1 · 30/11/2026 | Primeira versão numerada; doação à APEP |
-| Olho de Lince (ODL) | odl/folder-cliente | v1 · 30/11/2026 | Primeira versão numerada; doação à APEP |
+| Olho de Lince (ODL) | odl/folder-cliente | v2 · 04/12/2026 | Novidade da IA no topo (v1 · 30/11/2026: primeira versão numerada; doação à APEP) |
 | Programa Vizinhança Segura FlySeg | flyseg-materiais/folder-pvs | v1 · 30/11/2026 | Primeira versão numerada |
 | Folders de campanha XDR e MDR | campanhas/vision-xdr, campanhas/vision-mdr | v1 · 30/11/2026 | Primeira versão numerada (carimbo) |
