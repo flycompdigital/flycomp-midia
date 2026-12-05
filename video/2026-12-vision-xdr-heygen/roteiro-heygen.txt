@@ -1,7 +1,7 @@
-ROTEIRO — VISION XDR BY VIGILANT E VISION XDR + MDR | FLYCOMP DIGITAL | 45 SEGUNDOS | v2 · 05/12/2026
+ROTEIRO — VISION XDR BY VIGILANT E VISION XDR + MDR | FLYCOMP DIGITAL | 55 SEGUNDOS | v3 · 05/12/2026
 
 Formato: vídeo vertical 9:16 (Reels, Stories e impulsionamento). Se quiser a versão do LinkedIn, gerar também em 16:9 com o mesmo roteiro.
-Duração: aproximadamente 45 segundos
+Duração: aproximadamente 55 segundos
 Idioma: português do Brasil (pt-BR)
 Apresentador: avatar já criado (Marcus Pontes), voz em português do Brasil, tom seguro, direto e próximo de dono de empresa; sem tom de medo nem de alarme
 Estilo: tecnológico e limpo, motion graphics nas cores da Vision (fundo azul-noite #0b1220, azul #0b6fb8, ciano #38bdf8, destaque âmbar #ffb020, texto claro #f2f5fa)
@@ -11,7 +11,7 @@ ASSETS ANEXADOS (usar exatamente estes arquivos, sem redesenhar):
 - vigilant-branco.png: logo da Vigilant (texto branco: usar sobre fundo escuro). A Vigilant vem EM DESTAQUE: logo da Vigilant maior, em cima, e "Vision XDR by Vigilant" embaixo, menor.
 - selo-enterprise-vigilant.png: selo "Vigilant Partner Program Enterprise" da FlyComp Digital. Usar na cena 4 e no rodapé da cena 5, ao lado do logo da FlyComp. Não redesenhar.
 - vision-logo.png: logo VISION (texto claro: usar sobre fundo escuro). Uso secundário: a Vigilant aparece sempre maior que o VISION.
-- flycomp-logo.png: logo da FlyComp Digital (versão negativa: usar sobre fundo escuro).
+- flycomp-logo.png: logo da FlyComp Digital (versão negativa, clara: usar SEMPRE sobre fundo escuro; nunca sobre faixa branca ou clara, onde some).
 - qrcode-whatsapp.png: QR code que abre o WhatsApp comercial (11) 4283-7330. Mostrar inteiro, reto, com a borda branca, grande e parado por pelo menos 3 segundos. Não recortar, distorcer nem animar.
 
 GLOSSÁRIO DE PRONÚNCIA (Brand Glossary):
@@ -23,13 +23,13 @@ FlyCompers = Flái-Cómpers
 xdr.vision = éks-dê-érre ponto vísion
 
 CENA 1 — GANCHO | 0–6s
-NARRAÇÃO: Um clique errado de um funcionário pode parar a sua empresa por dias. E o antivírus nem sempre percebe.
-TEXTOS NA TELA: 1 clique. Dias parado.
+NARRAÇÃO: A maior parte dos ataques começa de dentro: um funcionário enganado, um acesso indevido, um clique errado. E isso pode parar a sua empresa por dias, sem o antivírus perceber.
+TEXTOS NA TELA: O ataque começa de dentro / 1 clique. Dias parado.
 VISUAL: Motion graphics: tela de computador com um e-mail sendo aberto e um alerta vermelho discreto se espalhando para outras máquinas. Sem caveiras, hackers encapuzados ou logos de outras marcas.
 
 CENA 2 — O QUE É | 6–16s
-NARRAÇÃO: O Vision XDR by Vigilant protege todas as máquinas da empresa analisando o comportamento, não só o que já é conhecido. E uma equipe acompanha os alertas graves vinte e quatro horas por dia.
-TEXTOS NA TELA: [logo Vigilant] Vision XDR by Vigilant / Detecta pelo comportamento / Alertas graves acompanhados 24h
+NARRAÇÃO: O Vision XDR by Vigilant é uma solução anti-hacker interno e externo: protege todas as máquinas analisando o comportamento, não só o que já é conhecido. E uma equipe acompanha os alertas graves vinte e quatro horas por dia.
+TEXTOS NA TELA: [logo Vigilant] Vision XDR by Vigilant / Anti-hacker interno e externo / Detecta pelo comportamento / Alertas graves acompanhados 24h
 VISUAL: Apresentador em plano médio, com o rosto livre. No topo, o logo da Vigilant em destaque e, logo abaixo e menor, "Vision XDR by Vigilant". Ao lado, ícones de computadores e servidores ligados a um escudo, acendendo em sequência.
 
 CENA 3 — COM MDR | 16–26s
@@ -38,20 +38,21 @@ TEXTOS NA TELA: Vision XDR + MDR / Analista dedicado / Resposta em até 1h / Ame
 VISUAL: Dois cartões com borda ciano aparecendo conforme a fala: "1h" e "6h" em destaque âmbar.
 
 CENA 4 — QUEM ENTREGA | 26–35s
-NARRAÇÃO: Quem entrega são os FlyCompers, do time que fez a Muralha Paulista e o Disque Denúncia cento e oitenta e um. E quanto mais máquinas, menor o valor por máquina.
-TEXTOS NA TELA: Muralha Paulista · Disque Denúncia 181 / Parceiro Enterprise Vigilant / Tecnologia brasileira da Vigilant / Quanto mais máquinas, menor o valor por máquina
-VISUAL: Logo da FlyComp Digital com o selo Enterprise da Vigilant ao lado e a legenda "Parceiro Enterprise". Os dois nomes de projeto em texto simples, sem brasões, fardas ou viaturas. Uma barra que diminui conforme o número de máquinas cresce.
+NARRAÇÃO: Quem entrega são os FlyCompers, profissionais certificados com experiência em grandes projetos de segurança pública em São Paulo. E quanto mais máquinas, menor o valor por máquina.
+TEXTOS NA TELA: FlyCompers: profissionais certificados / Experiência em grandes projetos de segurança pública em SP / Parceiro Enterprise Vigilant / Tecnologia brasileira da Vigilant / Quanto mais máquinas, menor o valor por máquina
+VISUAL: Cartão GRANDE sobre fundo azul-noite #0b1220 (NUNCA fundo branco ou claro atrás dos logos): logo da FlyComp Digital (versão negativa, clara) bem visível, ocupando pelo menos 60% da largura do cartão, e ao lado o selo Enterprise da Vigilant no mesmo tamanho de altura, com a legenda "Parceiro Enterprise" embaixo. Este cartão fica parado por pelo menos 3 segundos e não deve ser uma faixa fina no topo da tela. Sem nomes de projetos específicos, brasões, fardas ou viaturas. Uma barra que diminui conforme o número de máquinas cresce.
 
 CENA 5 — CONVITE | 35–45s
 NARRAÇÃO: Teste grátis em até vinte máquinas por quinze dias, no seu ambiente, sem compromisso. Chame a gente no WhatsApp.
 TEXTOS NA TELA: Teste grátis: até 20 máquinas por 15 dias / WhatsApp (11) 4283-7330 / xdr.vision
-VISUAL: QR code literal, grande e parado por pelo menos 3 segundos, com "(11) 4283-7330" e "xdr.vision" abaixo. No rodapé: logo da Vigilant, logo da FlyComp Digital e o selo Enterprise da Vigilant.
+VISUAL: QR code literal, grande e parado por pelo menos 3 segundos, com "(11) 4283-7330" e "xdr.vision" abaixo. No rodapé, sobre fundo escuro: logo da Vigilant, logo da FlyComp Digital (versão negativa, bem legível) e o selo Enterprise da Vigilant.
 RODAPÉ FIXO NESTA CENA (texto pequeno): FlyComp Digital, uma empresa do Ecossistema FlyGroup.
 
 O QUE NÃO DIZER NEM MOSTRAR:
 - "by Vigilant" no Vision MDR: o MDR é da FlyComp. O "by Vigilant" vale só para o Vision XDR.
 - Preço fechado, desconto em porcentagem ou NDR.
 - LGPD.
+- Que a FlyComp ou os FlyCompers fizeram a Muralha Paulista ou o Disque Denúncia 181 (não citar esses projetos neste vídeo).
 - E-mail de suporte ou qualquer outro contato além do WhatsApp (11) 4283-7330 e de xdr.vision.
 - Site da Vigilant (não mostrar nem falar o endereço deles).
 - Promessa de "100% de proteção" ou "nunca mais será atacado".
