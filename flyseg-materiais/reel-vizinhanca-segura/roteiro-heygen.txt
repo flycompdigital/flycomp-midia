@@ -1,7 +1,7 @@
 ROTEIRO REVISADO — VIZINHANÇA SEGURA | FLYSEG VISION | v2 · 05/12/2026
 
 Formato: vídeo vertical 9:16
-Duração: aproximadamente 31 segundos
+Duração: aproximadamente 35 segundos
 Idioma: português do Brasil (pt-BR)
 Apresentador: avatar já criado (Marcus Pontes), voz em português do Brasil, tom calmo e próximo, sem tom de medo
 Estilo: minimalista, limpo, institucional, com motion graphics, A-roll do apresentador e B-roll com os assets reais do folder.
@@ -12,7 +12,8 @@ ASSETS ANEXADOS (usar exatamente estes arquivos, sem redesenhar):
 - qrcode-vizinhanca-segura.png: QR code do folder (abre o Instagram @flysegvision). Mostrar inteiro, reto, com a borda branca ao redor, em tamanho grande e parado por pelo menos 3 segundos. Não recortar, não distorcer, não aplicar filtro, desfoque, transparência ou animação sobre ele.
 - placa-vizinhanca-segura.jpg: foto real da placa. Não redesenhar nem alterar textos; pode aplicar aproximação suave.
 - mwl-logo-transparente.png: logo da plataforma MWL, fundo transparente. Usar na cena 2, junto do selo "Plataforma MWL".
-- totem-olho-de-lince-logo.png: usar na cena 5, quando a narração fala do totem.
+- totem-olho-de-lince-logo.png: logo do Olho de Lince (o lince em neon laranja e azul). Usar na cena 5, quando a narração fala do totem.
+- apep-selo.png: selo da APEP Brasil (escudo verde, dourado e azul). Usar na cena 6, quando a narração fala da APEP. Não redesenhar.
 
 CENA 1 — ABERTURA | 0–4s
 NARRAÇÃO: Um cinturão digital contra o crime, na sua rua.
@@ -47,7 +48,14 @@ GRAFIA DAS LEGENDAS: A rua também pode receber o Totem Olho de Lince, com intel
 TEXTOS NA TELA: Totem Olho de Lince / Modelos Pole · Box · Eye / Imagens gravadas
 VISUAL: Usar o arquivo totem-olho-de-lince-logo.png (o lince em neon laranja e azul) sobre fundo escuro, com brilho suave. NÃO usar a foto da placa nesta cena: a placa aparece só no encerramento. Adicionar as etiquetas "Totem Olho de Lince", "Modelos Pole · Box · Eye" e "Imagens gravadas". Os nomes Pole, Box e Eye aparecem só na tela, não na fala. Nunca escrever "poste".
 
-CENA 6 — ENCERRAMENTO | 25–31s
+CENA 6 — APEP BRASIL | 25–29s
+NARRAÇÃO: E parte do lucro da plataforma MWL e do Totem Olho de Lince é doada à APEP Brasil.
+PRONÚNCIA DA NARRAÇÃO: APEP deve ser pronunciado como "A-pépi".
+GRAFIA DAS LEGENDAS: E parte do lucro da plataforma MWL e do Totem Olho de Lince é doada à APEP Brasil.
+TEXTOS NA TELA: Parte do lucro é doada à APEP Brasil / apepbrasil.org
+VISUAL: Selo real da APEP Brasil (apep-selo.png) em destaque sobre fundo escuro, com o texto abaixo. Sem percentual e sem outros números.
+
+CENA 7 — ENCERRAMENTO | 29–35s
 NARRAÇÃO: Leve o Vizinhança Segura para sua rua. Fale com a FlySeg Vision pelo WhatsApp.
 TEXTOS NA TELA: VIZINHANÇA SEGURA / Escaneie para Conectar / @flysegvision / (11) 4283-7330 / Leve o programa para sua rua
 VISUAL: Motion graphic final em layout vertical institucional, com logo real da FlySeg Vision, foto real da placa, QR code literal extraído do folder e barra inferior com Instagram e WhatsApp.
@@ -55,6 +63,7 @@ VISUAL: Motion graphic final em layout vertical institucional, com logo real da 
 PRONÚNCIAS PARA CONFIGURAR NO GLOSSÁRIO:
 FlySeg = Flai Ség
 MWL = ême dáblio éle
+APEP = A-pépi
 
 IMPORTANTE: As ocorrências não são compartilhadas com os vizinhos: não sugerir na tela que alertas ou ocorrências vão para a rua. O que os vizinhos compartilham são as câmeras.
 IMPORTANTE: Na fala, usar sempre "plataforma MWL" e "Totem Olho de Lince" (nunca "MWL.camera" nem "ODL.camera"). Manter nas legendas a grafia correta: FlySeg e MWL.
