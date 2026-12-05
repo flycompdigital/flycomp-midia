@@ -1,9 +1,11 @@
-ROTEIRO REVISADO — VIZINHANÇA SEGURA | FLYSEG VISION
+ROTEIRO REVISADO — VIZINHANÇA SEGURA | FLYSEG VISION | v2 · 05/12/2026
 
 Formato: vídeo vertical 9:16
 Duração: aproximadamente 31 segundos
 Idioma: português do Brasil (pt-BR)
+Apresentador: avatar já criado (Marcus Pontes), voz em português do Brasil, tom calmo e próximo, sem tom de medo
 Estilo: minimalista, limpo, institucional, com motion graphics, A-roll do apresentador e B-roll com os assets reais do folder.
+Música: trilha instrumental de fundo, suave e esperançosa, em volume baixo (sem disputar com a voz), do início ao fim.
 
 ASSETS ANEXADOS (usar exatamente estes arquivos, sem redesenhar):
 - flyseg-logo-transparente.png: logo da FlySeg Vision, fundo transparente. Garantir bom contraste: a palavra "VISION" é fina e cinza; em fundo muito escuro ou com textura, colocar o logo sobre um cartão claro ou com sombra suave.
@@ -36,14 +38,14 @@ VISUAL: Motion graphic vertical com footage discreto de vizinhos conversando e u
 
 CENA 4 — BENEFÍCIOS E INTEGRAÇÃO | 13–19s
 NARRAÇÃO: Você acompanha câmeras compartilhadas, ao vivo e gravadas, num raio de 500 metros.
-TEXTOS NA TELA: Raio de 500 m / Ao Vivo / Com Gravação / Possibilidade de integração com Muralha Paulista e Smart Sampa
-VISUAL: Apresentador em primeiro plano, com overlay de mini-mapa e os destaques "Raio de 500 m", "Ao Vivo" e "Com Gravação". Adicionar um selo separado, visualmente distinto do painel das forças de segurança, com o texto "Possibilidade de integração com Muralha Paulista e Smart Sampa". Não narrar esse selo e não cobrir o rosto do apresentador.
+TEXTOS NA TELA: Raio de 500 m / Ao Vivo / Com Gravação / Detecções por IA / Possibilidade de integração com Muralha Paulista e Smart Sampa
+VISUAL: Apresentador em primeiro plano, com overlay de mini-mapa e os destaques "Raio de 500 m", "Ao Vivo", "Com Gravação" e "Detecções por IA" (pessoas, veículos e placas). Adicionar um selo separado, visualmente distinto do painel das forças de segurança, com o texto "Possibilidade de integração com Muralha Paulista e Smart Sampa". Não narrar esse selo e não cobrir o rosto do apresentador.
 
 CENA 5 — TOTEM E EVIDÊNCIAS | 19–25s
-NARRAÇÃO: A rua também pode receber o Totem Olho de Lince e facilitar o acesso a evidências em ocorrências.
-GRAFIA DAS LEGENDAS: A rua também pode receber o Totem Olho de Lince e facilitar o acesso a evidências em ocorrências.
-TEXTOS NA TELA: Totem Olho de Lince / Totem e Box / Imagens gravadas
-VISUAL: Usar o arquivo totem-olho-de-lince-logo.png (o lince em neon laranja e azul) sobre fundo escuro, com brilho suave. NÃO usar a foto da placa nesta cena: a placa aparece só no encerramento. Adicionar as etiquetas "Totem Olho de Lince", "Totem e Box" e "Imagens gravadas".
+NARRAÇÃO: A rua também pode receber o Totem Olho de Lince, com inteligência artificial, e facilitar o acesso a evidências em ocorrências.
+GRAFIA DAS LEGENDAS: A rua também pode receber o Totem Olho de Lince, com inteligência artificial, e facilitar o acesso a evidências em ocorrências.
+TEXTOS NA TELA: Totem Olho de Lince / Modelos Pole · Box · Eye / Imagens gravadas
+VISUAL: Usar o arquivo totem-olho-de-lince-logo.png (o lince em neon laranja e azul) sobre fundo escuro, com brilho suave. NÃO usar a foto da placa nesta cena: a placa aparece só no encerramento. Adicionar as etiquetas "Totem Olho de Lince", "Modelos Pole · Box · Eye" e "Imagens gravadas". Os nomes Pole, Box e Eye aparecem só na tela, não na fala. Nunca escrever "poste".
 
 CENA 6 — ENCERRAMENTO | 25–31s
 NARRAÇÃO: Leve o Vizinhança Segura para sua rua. Fale com a FlySeg Vision pelo WhatsApp.
@@ -54,6 +56,7 @@ PRONÚNCIAS PARA CONFIGURAR NO GLOSSÁRIO:
 FlySeg = Flai Ség
 MWL = ême dáblio éle
 
+IMPORTANTE: As ocorrências não são compartilhadas com os vizinhos: não sugerir na tela que alertas ou ocorrências vão para a rua. O que os vizinhos compartilham são as câmeras.
 IMPORTANTE: Na fala, usar sempre "plataforma MWL" e "Totem Olho de Lince" (nunca "MWL.camera" nem "ODL.camera"). Manter nas legendas a grafia correta: FlySeg e MWL.
 
 PUBLICAÇÃO NO INSTAGRAM: Ao publicar, ativar manualmente "Rótulo de IA" nas opções avançadas, pois o apresentador é um avatar realista gerado por inteligência artificial.
