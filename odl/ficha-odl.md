@@ -8,18 +8,18 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 - Chamada: **"Pare de apenas gravar. Comece a proteger!"**
 
 ## Modelos
-- **Totem:** poste com quatro câmeras e visão de 360°. A cor amarela vem do Fusca 77 amarelo Java do pai do MMP.
+- **Pole:** coluna de aço com quatro câmeras e visão de 360°. A cor amarela vem do Fusca 77 amarelo Java do pai do MMP.
 - **Box:** modelo de fachada com duas câmeras e visão de 180°.
 - **Eye:** uma câmera olho de peixe (fisheye) no meio da fachada, na parte superior do portão. Instalação simplificada: um cabo de rede vindo do roteador e tomada comum 127V. Não tem sirene, giroflex nem LED (não tem gateway nem módulo relé SR-201). Tem áudio. Bateria só pela versão que acompanha nobreak.
-- Sirene, giroflex, LED e a bateria de 1h20 valem para o Totem e o Box.
+- Sirene, giroflex, LED e a bateria de 1h20 valem para o Pole e o Box.
 
 ## Equipamento
-- Câmeras Full HD que filmam colorido à noite (quatro no Totem, duas no Box).
+- Câmeras Full HD que filmam colorido à noite (quatro no Pole, duas no Box).
 - Gravação de 7 dias.
 - Sirene de cerca de 120 dB e giroflex sempre integrados.
 - Luz LED que acende sozinha à noite.
 - Microfone que capta o som da rua e da calçada.
-- Poste de aço com a fiação protegida dentro dele. Funciona em baixa voltagem (PoE) e corta a energia se um cabo romper.
+- Coluna de aço com a fiação protegida dentro dele. Funciona em baixa voltagem (PoE) e corta a energia se um cabo romper.
 - Bateria opcional de até 1h20 para falta de energia.
 
 ## Instalação
@@ -33,7 +33,7 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 - O acionamento abre uma ocorrência no painel do MWL. As polícias e a guarda cadastradas nesse painel veem as imagens dos 30 segundos anteriores ao alerta.
 
 ## Comunidade
-- O QR Code no poste permite pedir imagens de um evento. Para isso, a pessoa precisa assinar o plano de acesso ao MWL.
+- O QR Code no totem permite pedir imagens de um evento. Para isso, a pessoa precisa assinar o plano de acesso ao MWL.
 
 ## Programas de segurança pública
 - Possibilidade de integração com o Muralha Paulista e o Smart Sampa, em São Paulo, e com programas de outras cidades.
@@ -41,7 +41,7 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 
 ## Exclusivo da FlySeg (fora do white label)
 - Coletor de pilhas e baterias em comodato, recolhido durante as manutenções, com descarte correto por empresa licenciada. A Green Eletron não é citada enquanto a parceria não estiver assinada.
-- QR Code no poste para achar o coletor mais próximo.
+- QR Code no totem para achar o coletor mais próximo.
 - Esses dois itens têm pedido de patente de uso conjunto.
 
 ## Modelo comercial
@@ -52,7 +52,7 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 
 ## Contato
 - (11) 4283-7330 · crm@flyseg.vision
-- Site principal: odl.camera. O olhodelince.com.br, que é o endereço impresso no poste, redireciona para o odl.camera.
+- Site principal: odl.camera. O olhodelince.com.br, que é o endereço impresso no totem, redireciona para o odl.camera.
 
 ## Homenagem
 - ODL = Olho De Lince, homenagem ao pai do MMP, Marco Antônio Munis Pontes.
@@ -62,7 +62,7 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 - **Central e monitoramento:** a FlySeg está sem CNAE de monitoramento, então o material não fala em central nem em "avisa nossa central".
 - **Roadmap:**
   - leitura de placas (LPR) e reconhecimento facial (as câmeras e a inteligência ainda estão em desenvolvimento no MWL);
-  - conversar pelo poste;
+  - conversar pelo totem;
   - botão de pânico pessoal;
   - dispositivo de SOS.
 - **Integração pública:** não dizer que o ODL "está integrado" ao Muralha Paulista ou ao Smart Sampa; o texto é "possibilidade de integração".
