@@ -15,12 +15,13 @@ ASSETS ANEXADOS (usar exatamente estes arquivos, sem redesenhar):
 - qrcode-whatsapp.png: QR code que abre o WhatsApp comercial (11) 4283-7330. Mostrar inteiro, reto, com a borda branca, grande e parado por pelo menos 3 segundos. Não recortar, distorcer nem animar.
 
 GLOSSÁRIO DE PRONÚNCIA (Brand Glossary):
-XDR = éks-dê-érre
+Vision XDR = Vísion Xis Dê Érre
+XDR = Xis Dê Érre
 MDR = ême-dê-érre
 Vigilant = Víjilant
 FlyComp = Flái-Cómp
 FlyCompers = Flái-Cómpers
-xdr.vision = éks-dê-érre ponto vísion
+xdr.vision = xis dê érre ponto vísion
 
 CENA 1 — GANCHO | 0–6s
 NARRAÇÃO: A maior parte dos ataques começa de dentro: um funcionário enganado, um acesso indevido, um clique errado. E isso pode parar a sua empresa por dias, sem o antivírus perceber.
@@ -38,9 +39,9 @@ TEXTOS NA TELA: Vision XDR + MDR / Analista dedicado / Resposta em até 1h / Ame
 VISUAL: Dois cartões com borda ciano aparecendo conforme a fala: "1h" e "6h" em destaque âmbar.
 
 CENA 4 — QUEM ENTREGA | 26–35s
-NARRAÇÃO: Quem entrega são os FlyCompers, profissionais certificados com experiência em grandes projetos de segurança pública em São Paulo. E quanto mais máquinas, menor o valor por máquina.
-TEXTOS NA TELA: FlyCompers: profissionais certificados / Experiência em grandes projetos de segurança pública em SP / Parceiro Enterprise Vigilant / Tecnologia brasileira da Vigilant / Quanto mais máquinas, menor o valor por máquina
-VISUAL: Cartão GRANDE sobre fundo azul-noite #0b1220 (NUNCA fundo branco ou claro atrás dos logos): logo da FlyComp Digital (versão negativa, clara) bem visível, ocupando pelo menos 60% da largura do cartão, e ao lado o selo Enterprise da Vigilant no mesmo tamanho de altura, com a legenda "Parceiro Enterprise" embaixo. Este cartão fica parado por pelo menos 3 segundos e não deve ser uma faixa fina no topo da tela. Sem nomes de projetos específicos, brasões, fardas ou viaturas. Uma barra que diminui conforme o número de máquinas cresce.
+NARRAÇÃO: Quem entrega são os FlyCompers, profissionais certificados que já atuaram em projetos como a Muralha Paulista e o Disque Denúncia cento e oitenta e um. E quanto mais máquinas, menor o valor por máquina.
+TEXTOS NA TELA: FlyCompers: profissionais certificados / Já atuaram em projetos como Muralha Paulista e Disque Denúncia 181 / Parceiro Enterprise Vigilant / Tecnologia brasileira da Vigilant / Quanto mais máquinas, menor o valor por máquina
+VISUAL: Cartão GRANDE sobre fundo azul-noite #0b1220 (NUNCA fundo branco ou claro atrás dos logos): logo da FlyComp Digital (versão negativa, clara) bem visível, ocupando pelo menos 60% da largura do cartão, e ao lado o selo Enterprise da Vigilant no mesmo tamanho de altura, com a legenda "Parceiro Enterprise" embaixo. Este cartão fica parado por pelo menos 3 segundos e não deve ser uma faixa fina no topo da tela. Os nomes dos projetos em texto simples, sem brasões, fardas ou viaturas. Uma barra que diminui conforme o número de máquinas cresce.
 
 CENA 5 — CONVITE | 35–45s
 NARRAÇÃO: Teste grátis em até vinte máquinas por quinze dias, no seu ambiente, sem compromisso. Chame a gente no WhatsApp.
@@ -52,7 +53,7 @@ O QUE NÃO DIZER NEM MOSTRAR:
 - "by Vigilant" no Vision MDR: o MDR é da FlyComp. O "by Vigilant" vale só para o Vision XDR.
 - Preço fechado, desconto em porcentagem ou NDR.
 - LGPD.
-- Que a FlyComp ou os FlyCompers fizeram a Muralha Paulista ou o Disque Denúncia 181 (não citar esses projetos neste vídeo).
+- Que a FlyComp fez ou entregou a Muralha Paulista ou o Disque Denúncia 181: os profissionais atuaram nesses projetos por outras empresas. Usar só "já atuaram em projetos como".
 - E-mail de suporte ou qualquer outro contato além do WhatsApp (11) 4283-7330 e de xdr.vision.
 - Site da Vigilant (não mostrar nem falar o endereço deles).
 - Promessa de "100% de proteção" ou "nunca mais será atacado".
