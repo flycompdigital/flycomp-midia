@@ -10,7 +10,7 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 ## Modelos
 - **Pole:** coluna de aço com quatro câmeras e visão de 360°. A cor amarela vem do Fusca 77 amarelo Java do pai do MMP.
 - **Box:** modelo de fachada com duas câmeras e visão de 180°.
-- **Eye:** uma câmera olho de peixe (fisheye) no meio da fachada, na parte superior do portão. Instalação simplificada: um cabo de rede vindo do roteador e tomada comum 127V. Não tem sirene, giroflex nem LED (não tem gateway nem módulo relé SR-201). Tem áudio. Bateria só pela versão que acompanha nobreak.
+- **Eye:** uma câmera olho de peixe (fisheye) no meio da fachada, na parte superior do portão. Instalação simplificada: um cabo de rede vindo do roteador e tomada comum de 127V ou 220V, inclusive na versão com nobreak. Não tem sirene, giroflex nem LED (não tem gateway nem módulo relé SR-201). Tem áudio. Bateria só pela versão que acompanha nobreak.
 - Sirene, giroflex, LED e a bateria de 1h20 valem para o Pole e o Box.
 
 ## Equipamento
@@ -23,14 +23,14 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 - Bateria opcional de até 1h20 para falta de energia.
 
 ## Instalação
-- Precisa de uma tomada 220V, que pode vir do quadro (o ODL tem disjuntor próprio), e de um ponto de internet, de preferência com cabo.
+- Pole e Box precisam de uma tomada 220V, que pode vir do quadro (o ODL tem disjuntor próprio); o Eye aceita 127V ou 220V. Todos precisam e de um ponto de internet, de preferência com cabo.
 - Se a internet com cabo cair, o ODL passa sozinho para o Wi-Fi e pode usar mais de uma rede.
 - Não é preciso mexer no roteador; o cliente pode trocar de roteador sem avisar.
 - As imagens trafegam com criptografia, sem expor a rede do cliente.
 
 ## Emergência
 - Pelo app, o cliente aciona remotamente a sirene e o giroflex.
-- O acionamento abre uma ocorrência no painel do MWL. As polícias e a guarda cadastradas nesse painel veem as imagens dos 30 segundos anteriores ao alerta.
+- O acionamento abre uma ocorrência no painel do MWL. A ocorrência entra no painel com o vídeo de 30 segundos antes e 30 segundos depois do alerta, e as polícias e a guarda cadastradas nesse painel veem esse vídeo.
 
 ## Comunidade
 - O QR Code no totem permite pedir imagens de um evento. Para isso, a pessoa precisa assinar o plano de acesso ao MWL.
