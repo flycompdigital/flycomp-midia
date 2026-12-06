@@ -1,0 +1,52 @@
+ROTEIRO — FLYSEG VISION | VIZINHANÇA SEGURA | VENDA | 30 SEGUNDOS
+v1 · 05/12/2026
+
+Formato: vídeo vertical 9:16 (Reels, Stories e impulsionamento)
+Duração: aproximadamente 30 segundos
+Idioma: português do Brasil (pt-BR)
+Apresentador: avatar MVP (Marcus Pontes) de terno azul, já selecionado; voz em português do Brasil, tom seguro, direto e próximo; sem tom de medo nem de alarme
+Trilha: instrumental de fundo, moderna e confiante, em volume baixo sob a narração
+Legendas: inseridas pelo HeyGen, em português
+Objetivo: VENDA. O vídeo termina com uma única ação: mandar a palavra-chave no WhatsApp (11) 4283-7330. O QR code anexado já abre o WhatsApp com a palavra.
+Estilo: forte e direto, motion graphics nas cores da FlySeg (preto #111111, amarelo #F2C230, vermelho #B9252B, branco)
+
+ASSETS ANEXADOS (usar exatamente estes arquivos, sem redesenhar):
+- flyseg-logo.png: logo da FlySeg Vision.
+- odl-logo.png: logo do Totem Olho de Lince (ODL.camera).
+- placa-vizinhanca-segura.jpg: foto da placa Vizinhança Segura (mostrar inteira, sem distorcer).
+- qrcode-whatsapp-rua.png: QR code que abre o WhatsApp com a palavra RUA. Mostrar inteiro, reto, grande e parado por pelo menos 3 segundos. Não recortar, distorcer nem animar.
+
+GLOSSÁRIO DE PRONÚNCIA (Brand Glossary):
+FlySeg = Flai Ségui
+FlySeg Vision = Flai Ségui Vísion
+
+CENA 1 — GANCHO | 0–4s
+NARRAÇÃO: O ladrão escolhe a rua onde ninguém está olhando.
+TEXTOS NA TELA: Ninguém olhando?
+VISUAL: Rua escura estilizada em motion graphics (sem pessoas, casas ou placas reais).
+
+CENA 2 — A REDE | 4–12s
+NARRAÇÃO: Com a FlySeg, a sua câmera e a do vizinho viram uma rede: cada um acompanha a rua pelo celular, ao vivo e gravado.
+TEXTOS NA TELA: Sua câmera + a do vizinho = uma rede
+VISUAL: Apresentador em plano médio, rosto livre. Ao lado, ícones de casas ligadas por linhas amarelas formando uma rede.
+
+CENA 3 — O OLHO DE LINCE | 12–18s
+NARRAÇÃO: E o Olho de Lince, com sirene e giroflex, mostra que essa rua se cuida.
+TEXTOS NA TELA: Totem Olho de Lince · sirene e giroflex
+VISUAL: Logo do Olho de Lince em destaque, com luz de giroflex vermelha e amarela piscando suave.
+
+CENA 4 — A OFERTA | 18–25s
+NARRAÇÃO: Reúna os vizinhos e a gente vai até a sua rua montar o projeto, com a placa Vizinhança Segura de brinde.
+TEXTOS NA TELA: Reúna os vizinhos / Projeto na sua rua / Placa Vizinhança Segura de brinde
+VISUAL: Foto da placa Vizinhança Segura (placa-vizinhanca-segura.jpg) em destaque, com o selo "BRINDE".
+
+CENA 5 — CHAMADA | 25–30s
+NARRAÇÃO: Mande RUA no WhatsApp onze, quatro dois oito três, sete três três zero.
+TEXTOS NA TELA: Mande RUA / WhatsApp (11) 4283-7330 / flyseg.vision
+VISUAL: QR code literal grande, centralizado, com "Mande RUA" acima e o número abaixo. Logo da FlySeg pequeno.
+
+O QUE NÃO DIZER NEM MOSTRAR (lei de segurança privada):
+- Monitoramento, central, vigilância 24 horas, cyber/cibersegurança, botão de pânico.
+- Preço ou valores.
+- Promessa de evitar crimes ou "100% seguro"; sem alarmismo.
+- Pessoas reais além do apresentador; placas de carro, rostos ou casas reais.

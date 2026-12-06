@@ -1,0 +1,52 @@
+ROTEIRO — VISION XDR | VENDA | TESTE GRÁTIS | 30 SEGUNDOS
+v1 · 05/12/2026
+
+Formato: vídeo vertical 9:16 (Reels, Stories e impulsionamento)
+Duração: aproximadamente 30 segundos
+Idioma: português do Brasil (pt-BR)
+Apresentador: avatar MVP (Marcus Pontes) de terno azul, já selecionado; voz em português do Brasil, tom seguro, direto e próximo; sem tom de medo nem de alarme
+Trilha: instrumental de fundo, moderna e confiante, em volume baixo sob a narração
+Legendas: inseridas pelo HeyGen, em português
+Objetivo: VENDA. O vídeo termina com uma única ação: mandar a palavra-chave no WhatsApp (11) 4283-7330. O QR code anexado já abre o WhatsApp com a palavra.
+Estilo: tecnológico e limpo, motion graphics nas cores da Vision (fundo azul-noite #0b1220, azul #0b6fb8, ciano #38bdf8, destaque âmbar #ffb020, texto claro #f2f5fa)
+
+ASSETS ANEXADOS (usar exatamente estes arquivos, sem redesenhar):
+- vision-logo.png: logo do Vision XDR.
+- vigilant-branco.png: logo da Vigilant (branco, sobre fundo escuro).
+- flycomp-logo.png: logo da FlyComp Digital.
+- qrcode-whatsapp-teste.png: QR code que abre o WhatsApp com a palavra TESTE. Mostrar inteiro, reto, grande e parado por pelo menos 3 segundos. Não recortar, distorcer nem animar.
+
+GLOSSÁRIO DE PRONÚNCIA (Brand Glossary):
+FlyComp = Flai Comp
+FlyCompers = Flai Compers
+
+CENA 1 — GANCHO | 0–4s
+NARRAÇÃO: Seu antivírus bloqueia o que já conhece. E o que ele não conhece?
+TEXTOS NA TELA: Antivírus não basta
+VISUAL: Apresentador em plano médio, rosto livre. Texto grande em âmbar.
+
+CENA 2 — A DOR | 4–10s
+NARRAÇÃO: Em média, uma empresa leva onze meses para descobrir que foi invadida.
+TEXTOS NA TELA: 11 meses · Fonte: Vigilant
+VISUAL: Número "11 meses" enorme em âmbar sobre fundo azul-noite.
+
+CENA 3 — A SOLUÇÃO | 10–18s
+NARRAÇÃO: O Vision XDR vigia todas as máquinas vinte e quatro horas, bloqueia o ataque sozinho, e a central da Vigilant acompanha os alertas graves.
+TEXTOS NA TELA: Vigia 24h · Bloqueia sozinho · Central da Vigilant
+VISUAL: Logo do Vision XDR no topo e logo da Vigilant abaixo. Ícones de computadores e servidores ligados a um escudo, acendendo em sequência.
+
+CENA 4 — A OFERTA | 18–24s
+NARRAÇÃO: Teste grátis por quinze dias, em até vinte máquinas, sem compromisso. Quem entrega são os FlyCompers, que entregaram a Muralha Paulista.
+TEXTOS NA TELA: TESTE GRÁTIS · 15 dias · até 20 máquinas / Quem entrega: FlyCompers
+VISUAL: Cartão grande com borda ciano e a oferta; logo da FlyComp pequeno abaixo.
+
+CENA 5 — CHAMADA | 24–30s
+NARRAÇÃO: Mande TESTE no WhatsApp onze, quatro dois oito três, sete três três zero, e a gente agenda.
+TEXTOS NA TELA: Mande TESTE / WhatsApp (11) 4283-7330 / xdr.vision
+VISUAL: QR code literal grande, centralizado, com "Mande TESTE" acima e o número abaixo, em destaque. Logo do Vision XDR pequeno.
+
+O QUE NÃO DIZER NEM MOSTRAR:
+- Preço ou valores.
+- Que a FlyComp entregou a Muralha Paulista (são os FlyCompers, profissionais).
+- Garantia absoluta ("100% seguro", "nunca mais será invadido").
+- Marcas de concorrentes.

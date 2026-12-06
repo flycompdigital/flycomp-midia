@@ -1,0 +1,51 @@
+ROTEIRO — MWL.CAMERA PARA INTEGRADORES | VENDA | 30 SEGUNDOS
+v1 · 05/12/2026
+
+Formato: vídeo vertical 9:16 (Reels, Stories e impulsionamento)
+Duração: aproximadamente 30 segundos
+Idioma: português do Brasil (pt-BR)
+Apresentador: avatar MVP (Marcus Pontes) de terno azul, já selecionado; voz em português do Brasil, tom seguro, direto e próximo; sem tom de medo nem de alarme
+Trilha: instrumental de fundo, moderna e confiante, em volume baixo sob a narração
+Legendas: inseridas pelo HeyGen, em português
+Objetivo: VENDA. O vídeo termina com uma única ação: mandar a palavra-chave no WhatsApp (11) 4283-7330. O QR code anexado já abre o WhatsApp com a palavra.
+Estilo: limpo e profissional, motion graphics nas cores do MWL.camera (fundo claro #F5F7F9, tinta #0E1A28, azul #1E5DA6, destaque âmbar #E8A23A)
+
+ASSETS ANEXADOS (usar exatamente estes arquivos, sem redesenhar):
+- mwl-logo.png: logo do MWL.camera.
+- qrcode-whatsapp-integrador.png: QR code que abre o WhatsApp com a palavra INTEGRADOR. Mostrar inteiro, reto, grande e parado por pelo menos 3 segundos. Não recortar, distorcer nem animar.
+
+GLOSSÁRIO DE PRONÚNCIA (Brand Glossary):
+MWL.camera = eme dáblio ele ponto câmera
+MWL = eme dáblio ele
+FlyGroup = Flai Grupi
+
+CENA 1 — GANCHO | 0–5s
+NARRAÇÃO: Você instala câmera? Então você já tem o cliente. Falta a renda que se repete todo mês.
+TEXTOS NA TELA: Você instala câmera? / Falta a renda de todo mês
+VISUAL: Apresentador em plano médio, rosto livre. Ícone de câmera e de ferramenta.
+
+CENA 2 — O PRODUTO | 5–12s
+NARRAÇÃO: Com o MWL.camera, as câmeras que você instala viram assinatura: o cliente e os vizinhos acompanham ao vivo pelo celular.
+TEXTOS NA TELA: Câmera instalada → assinatura mensal
+VISUAL: Logo do MWL.camera no topo. Celular estilizado com 4 câmeras ao vivo (ilustração, sem pessoas reais).
+
+CENA 3 — O GANHO | 12–20s
+NARRAÇÃO: Você vende com a sua marca, o FlyGroup cobra, e você ganha renda recorrente: parte de cada mensalidade, todo mês.
+TEXTOS NA TELA: Sua marca · O FlyGroup cobra · Renda recorrente
+VISUAL: Três cartões com borda âmbar acendendo conforme a fala; gráfico simples de barras subindo mês a mês (sem números).
+
+CENA 4 — SEM INVESTIMENTO | 20–25s
+NARRAÇÃO: Sem investir em servidor nem em sistema. E com possibilidade de integração com o Muralha Paulista e o Smart Sampa.
+TEXTOS NA TELA: Sem servidor · Sem sistema próprio / Possibilidade de integração: Muralha Paulista e Smart Sampa
+VISUAL: Ícones riscados de servidor; abaixo, os nomes dos programas em texto (sem brasões nem logos oficiais).
+
+CENA 5 — CHAMADA | 25–30s
+NARRAÇÃO: Mande INTEGRADOR no WhatsApp onze, quatro dois oito três, sete três três zero.
+TEXTOS NA TELA: Mande INTEGRADOR / WhatsApp (11) 4283-7330 / mwl.camera
+VISUAL: QR code literal grande, centralizado, com "Mande INTEGRADOR" acima e o número abaixo. Logo do MWL.camera pequeno.
+
+O QUE NÃO DIZER NEM MOSTRAR:
+- Percentuais, valores ou preços.
+- Que a integração com o Muralha Paulista ou o Smart Sampa já existe ou é oficial (sempre "possibilidade de integração").
+- Brasões, logos do governo, fardas ou viaturas.
+- Pessoas reais além do apresentador.

@@ -40,9 +40,8 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 - Esse texto fica num bloco separado do painel das forças.
 
 ## Exclusivo da FlySeg (fora do white label)
-- Coletor de pilhas e baterias em comodato, recolhido durante as manutenções, com descarte correto por empresa licenciada. A Green Eletron não é citada enquanto a parceria não estiver assinada.
+- Coletor de pilhas e baterias de uso doméstico, opcional: o cliente se compromete a levar o conteúdo ao ponto de entrega mais próximo sempre que precisar. A FlySeg não recolhe nem transporta. A Green Eletron não é citada enquanto a parceria não estiver assinada.
 - QR Code no totem para achar o coletor mais próximo.
-- Esses dois itens têm pedido de patente de uso conjunto.
 
 ## Modelo comercial
 - **Cliente final da FlySeg:** o equipamento fica em comodato.
