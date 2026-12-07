@@ -2,6 +2,9 @@
 
 Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprovada pelo MMP em 20/11/2026.
 
+## Logo
+- Usar sempre o logo vetorizado em `odl/logo/vetor/` (dez/2026) nos materiais novos. O que já foi publicado fica como está.
+
 ## Posicionamento
 - O ODL.camera é o **hardware** white label; o MWL.camera é o **sistema** white label. As imagens e os alertas do ODL passam pela plataforma MWL.camera, desenvolvida pela FlyComp Digital.
 - Título para o cliente final (FlySeg): **"Olho de Lince: segurança inteligente e amiga do meio ambiente"**. Quando o foco é o white label, o título é outro e a parte do meio ambiente sai.

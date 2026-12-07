@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Camada_2" data-name="Camada 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2861.88 2861.88">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #e18d47;
+      }
+
+      .cls-2 {
+        fill: none;
+        stroke: #e18d47;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 23px;
+      }
+    </style>
+  </defs>
+  <polygon class="cls-2" points="1943.51 2180.22 928.79 2180.22 928.79 1980.77 1845.54 1980.77 1943.51 1980.77 1943.51 2180.22"/>
+  <path class="cls-2" d="M1033.76,1980.77v-423.38c0-122.47,3.5-454.88,402.39-454.88s391.9,454.88,391.9,454.88v423.38"/>
+  <path class="cls-2" d="M1316.02,1261.14s-108.47,83.97-111.97,223.94c-3.5,139.96,0,220.44,0,220.44"/>
+  <circle class="cls-1" cx="1202.49" cy="1797.27" r="33.44"/>
+  <line class="cls-2" x1="806.33" y1="1446.98" x2="606.88" y2="1446.98"/>
+  <line class="cls-2" x1="1443.54" y1="681.66" x2="1443.54" y2="881.1"/>
+  <line class="cls-2" x1="988.87" y1="1058.48" x2="846.3" y2="919.01"/>
+  <line class="cls-2" x1="2055.55" y1="1446.98" x2="2255" y2="1446.98"/>
+  <line class="cls-2" x1="1873.01" y1="1058.48" x2="2015.58" y2="919.01"/>
+</svg>
