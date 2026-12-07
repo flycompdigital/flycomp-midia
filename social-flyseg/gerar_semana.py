@@ -1,6 +1,8 @@
 """Gera o lote semanal da FlySeg Vision a partir de conteudo_semana.py.
 
-Saída em social-flyseg/<pasta>/: slideN.html/.jpg, carrossel.pdf, resumo.html/.jpg,
+Saída em social-flyseg/<pasta>/: slideN (Instagram, com "Arraste" e numeração),
+fb-slideN (Facebook) e li-slideN (LinkedIn) sem "Arraste"/numeração e com a chamada
+de cada rede na última tela, carrossel.pdf (telas do LinkedIn), resumo.html/.jpg,
 story.html/.jpg, reelN.html/.jpg, reel-capa.jpg, reel.mp4, previa.jpg.
 Uso: python3 gerar_semana.py
 """
@@ -45,6 +47,7 @@ ul.fs li:before{content:"";flex-shrink:0;background:#F2C230;border-radius:4px}
 .fonte{color:#9a9a9a}
 .ft{position:absolute;display:flex;justify-content:space-between;align-items:center;color:#9a9a9a;border-top:2px solid rgba(255,255,255,.10)}
 .ft b{color:#fff}.ft .sw{color:#F2C230;font-weight:800}
+.nw{white-space:nowrap}
 """
 
 FEED = BASE + """body{width:1080px;height:1350px}
@@ -117,11 +120,17 @@ def fs(itens):
 def band(itens):
     return '<div class="band"><h3>Como a FlySeg ajuda</h3><ul>' + "".join(f"<li><span>{y(t)}</span></li>" for t in itens) + "</ul></div>"
 
-def telas(p, reel=False):
-    """Conteúdo das 5 telas (carrossel ou reel)."""
+CTAS = {
+    "ig": "Fale com a gente pelo direct",
+    "fb": "Fale com a gente por mensagem",
+    "li": 'Fale com a gente pelo <span class="nw">WhatsApp (11) 4283-7330</span><br>ou em <span class="nw">flyseg.vision</span>',
+}
+
+def telas(p, reel=False, rede="ig"):
+    """Conteúdo das 5 telas (carrossel ou reel); rede define a chamada da última tela."""
     fonte = f'<p class="fonte">Fonte: {p["fonte"]}</p>'
     extra = f'<p class="extra">{p["extra"]}</p>' if p.get("extra") and not reel else ""
-    cta = "Fale com a gente pelo direct"
+    cta = CTAS[rede]
     return [
         f'<img class="logo" src="{LOGO}"><div class="eb">{p["eyebrow"]}</div><h1>{y(p["titulo"])}</h1><p class="sub">{p["sub"]}</p>',
         f'<div class="eb">{p["fato_titulo"]}</div><p class="fato">{p["fato"]}</p>{fonte}',
@@ -156,15 +165,14 @@ async def shot(browser, html_path, out, w, h):
     if over > 2:
         print(f"  ATENÇÃO: conteúdo transborda {over}px em {out.name}")
 
-def video(d, n, seg=4.4, tr=0.5):
+def video(d, n, semente, seg=4.4, tr=0.5):
     ins, filt = [], []
     for i in range(1, n + 1):
         ins += ["-loop", "1", "-t", str(seg), "-framerate", "30", "-i", str(d / f"reel{i}.jpg")]
-    # trilha instrumental original (trilha.py), com semente pela pasta para variar entre posts
+    # trilha instrumental original (brand/gerar_trilha.py), semente diferente por post
     total = seg * n - tr * (n - 1)
-    semente = zlib.crc32(d.name.encode()) % 16
     wav = d / "trilha.wav"
-    subprocess.run([sys.executable, str(AQUI / "trilha.py"), str(wav), f"{total:.2f}", str(semente)], check=True)
+    subprocess.run([sys.executable, str(AQUI.parent / "brand" / "gerar_trilha.py"), str(wav), f"{total:.2f}", str(semente)], check=True)
     ins += ["-i", str(wav)]
     filt.append(f"[{n}:a]loudnorm=I=-16:TP=-1.5:LRA=11,aresample=44100[aud]")
     for i in range(n):
@@ -210,6 +218,12 @@ async def main():
                 foot = f'<div class="ft"><span><b>FlySeg Vision</b></span><span class="sw">{sw}</span></div>'
                 f = d / f"slide{i}.html"; f.write_text(doc(FEED, inner, foot), encoding="utf-8")
                 await shot(br, f, d / f"slide{i}.jpg", 1080, 1350)
+            for rede, pre in (("fb", "fb-"), ("li", "li-")):
+                tl = telas(p, rede=rede)
+                for i, inner in enumerate(tl, 1):
+                    foot = '<div class="ft"><span><b>FlySeg Vision</b></span><span>flyseg.vision</span></div>'
+                    f = d / f"{pre}slide{i}.html"; f.write_text(doc(FEED, inner, foot), encoding="utf-8")
+                    await shot(br, f, d / f"{pre}slide{i}.jpg", 1080, 1350)
             f = d / "resumo.html"; f.write_text(resumo(p), encoding="utf-8")
             await shot(br, f, d / "resumo.jpg", 1080, 1350)
             f = d / "story.html"; f.write_text(story(p), encoding="utf-8")
@@ -219,8 +233,8 @@ async def main():
                 f = d / f"reel{i}.html"; f.write_text(doc(REEL, inner), encoding="utf-8")
                 await shot(br, f, d / f"reel{i}.jpg", 1080, 1920)
             Image.open(d / "reel1.jpg").save(d / "reel-capa.jpg", quality=92)
-            subprocess.run(["img2pdf", *[str(d / f"slide{i}.jpg") for i in range(1, len(sl) + 1)], "-o", str(d / "carrossel.pdf")], check=True)
-            video(d, len(rl))
+            subprocess.run(["img2pdf", *[str(d / f"li-slide{i}.jpg") for i in range(1, len(sl) + 1)], "-o", str(d / "carrossel.pdf")], check=True)
+            video(d, len(rl), p["semente"])
             previa(d, len(sl))
         await br.close()
 
