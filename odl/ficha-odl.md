@@ -24,9 +24,9 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 
 ## Instalação
 - Pole e Box precisam de uma tomada 220V, que pode vir do quadro (o ODL tem disjuntor próprio); o Eye aceita 127V ou 220V. Todos precisam e de um ponto de internet, de preferência com cabo.
-- Se a internet com cabo cair, o ODL passa sozinho para o Wi-Fi e pode usar mais de uma rede.
+- Pole e Box: se a internet com cabo cair, passam sozinhos para o Wi-Fi e podem usar mais de uma rede. O Eye não tem Wi-Fi: funciona só com cabo.
 - Não é preciso mexer no roteador; o cliente pode trocar de roteador sem avisar.
-- As imagens trafegam com criptografia, sem expor a rede do cliente.
+- Pole e Box: as imagens trafegam por VPN com criptografia. Eye: envia as imagens direto à plataforma (RTMP, sem criptografia). Nenhum modelo exige abrir portas ou expõe a rede do cliente.
 
 ## Emergência
 - Pelo app, o cliente aciona remotamente a sirene e o giroflex.
