@@ -19,7 +19,8 @@ Base de todo o material do ODL: site, folders, posts e kit do integrador. Aprova
 - Sirene de cerca de 120 dB e giroflex sempre integrados.
 - Luz LED que acende sozinha à noite.
 - Microfone que capta o som da rua e da calçada.
-- Coluna de aço com a fiação protegida dentro dele. Funciona em baixa voltagem (PoE) e corta a energia se um cabo romper.
+- Pole: coluna de aço com a fiação protegida por dentro, em baixa voltagem (PoE). Box e Eye não têm coluna de aço.
+- Nos três modelos, a energia é cortada se um cabo romper.
 - Bateria opcional de até 1h20 para falta de energia.
 
 ## Instalação
