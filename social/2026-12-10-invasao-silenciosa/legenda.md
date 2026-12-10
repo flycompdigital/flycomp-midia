@@ -17,9 +17,9 @@ O que fazer:
 Como a FlyComp ajuda:
 Vision XDR by Vigilant: monitoramento e resposta 24h em todas as máquinas. Analisa o comportamento, não só vírus conhecidos, e se integra ao que a sua empresa já tem.
 Vision MDR: consultoria especializada da FlyComp, com analista que responde e corrige o incidente. Inclui diagnóstico dos sistemas e teste de invasão em parceria com a Thallium Security.
-Nosso time atuou no Muralha Paulista (SSP-SP), no Disque Denúncia 181 e na segurança da PMESP.
+Nosso time entregou a Muralha Paulista (monitoramento) e atuou na modernização do Disque Denúncia 181 (WebDenúncia) e na cibersegurança da PMESP.
 
-Peça seu teste gratuito do Vision XDR. Fale com a gente pelo direct.
+Peça seu teste gratuito do Vigilant. Fale com a gente pelo direct.
 
 Fonte: UOL
 #cibersegurança #vazamentodedados #monitoramento #resposta #FlyCompDigital
@@ -41,9 +41,9 @@ O que fazer:
 Como a FlyComp ajuda:
 Vision XDR by Vigilant: monitoramento e resposta 24h em todas as máquinas. Analisa o comportamento, não só vírus conhecidos, e se integra ao que a sua empresa já tem.
 Vision MDR: consultoria especializada da FlyComp, com analista que responde e corrige o incidente. Inclui diagnóstico dos sistemas e teste de invasão em parceria com a Thallium Security.
-Nosso time atuou no Muralha Paulista (SSP-SP), no Disque Denúncia 181 e na segurança da PMESP.
+Nosso time entregou a Muralha Paulista (monitoramento) e atuou na modernização do Disque Denúncia 181 (WebDenúncia) e na cibersegurança da PMESP.
 
-Peça seu teste gratuito do Vision XDR. Fale com a gente por mensagem.
+Peça seu teste gratuito do Vigilant. Fale com a gente por mensagem.
 
 Fonte: UOL
 #cibersegurança #vazamentodedados #monitoramento #resposta #FlyCompDigital
@@ -65,9 +65,9 @@ O que fazer:
 Como a FlyComp ajuda:
 Vision XDR by Vigilant: monitoramento e resposta 24h em todas as máquinas. Analisa o comportamento, não só vírus conhecidos, e se integra ao que a sua empresa já tem.
 Vision MDR: consultoria especializada da FlyComp, com analista que responde e corrige o incidente. Inclui diagnóstico dos sistemas e teste de invasão em parceria com a Thallium Security.
-Nosso time atuou no Muralha Paulista (SSP-SP), no Disque Denúncia 181 e na segurança da PMESP.
+Nosso time entregou a Muralha Paulista (monitoramento) e atuou na modernização do Disque Denúncia 181 (WebDenúncia) e na cibersegurança da PMESP.
 
-Peça seu teste gratuito do Vision XDR. Fale com a gente pelo WhatsApp (11) 4283-7330 ou em flycomp.digital
+Peça seu teste gratuito do Vigilant. Fale com a gente pelo WhatsApp (11) 4283-7330 ou em flycomp.digital
 
 Fonte: UOL
 #cibersegurança #vazamentodedados #monitoramento #resposta #FlyCompDigital
