@@ -12,7 +12,7 @@ p.t{font-size:38px;line-height:1.45;color:#cbd5e1;margin-top:34px}
 .cta{margin-top:60px;background:linear-gradient(135deg,#7c3aed,#1d4ed8);border-radius:30px;padding:40px 44px}.cta b{font-size:46px;display:block}.cta span{font-size:30px;color:#e0e7ff;display:block;margin-top:12px;line-height:1.4}
 .av{position:absolute;left:84px;right:84px;bottom:50px;font-size:20px;color:#64748b;line-height:1.4}
 """
-MARCA = '<div class="marca"><img src="logo.png"><div><b>MWL.camera</b><small>Segurança privada colaborativa</small></div></div>'
+MARCA = '<div class="marca"><img src="logo.png"><div><b>MWL.camera</b><small>Segurança colaborativa</small></div></div>'
 def page(inner, n=None, tot=None, arraste=False, story=False):
     h = 1920 if story else 1350
     extra = f'<div class="pg">{n}/{tot}</div>' if n else ''

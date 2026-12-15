@@ -11,7 +11,7 @@ I={
 }
 def svg(k,size,color): return f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="{color}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{I[k]}</svg>'
 D=[
-("como-funciona","cctv","Como <span>funciona</span>","Segurança privada colaborativa, rua por rua.",["As câmeras que você já tem entram na plataforma","Ao vivo e gravações, no celular e na web","Ocorrências chegam com a gravação anexada"]),
+("como-funciona","cctv","Como <span>funciona</span>","Segurança colaborativa, rua por rua.",["As câmeras que você já tem entram na plataforma","Ao vivo e gravações, no celular e na web","Ocorrências chegam com a gravação anexada"]),
 ("vizinhos","users","Raio de <span>500 m</span>","Cada participante vê as câmeras compartilhadas perto do seu endereço.",["Moradores, comércios e condomínios juntos","A rede cresce a cada câmera nova","A rua inteira acompanha junto"]),
 ("forcas-de-seguranca","shield","Forças de <span>segurança</span>","As polícias e a Guarda Civil que aderirem veem as ocorrências no painel delas, sem custo.",["Cada comando vê só a sua área","Todo acesso fica registrado","Integração com o Muralha Paulista e o Smart Sampa"]),
 ("integradores","handshake","Para <span>integradores</span>","Sistema e hardware white label com a sua marca.",["MWL.camera: o sistema","ODL.camera: o hardware","Você fica com o cliente e com a receita"]),

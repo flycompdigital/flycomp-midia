@@ -52,8 +52,8 @@ def grade(ligada):
     return f'<div class="grid">{cams}{linhas}</div>'
 
 TELAS = [
- ("t1a", tela('<div class="eb">Segurança privada colaborativa</div><h1>Na sua rua já tem <span>câmera.</span></h1><p>Mas cada uma olha só para o próprio portão.</p>' + grade(False))),
- ("t1b", tela('<div class="eb">Segurança privada colaborativa</div><h1>As câmeras da sua rua, <span>numa rede só.</span></h1><p>Quem decide o que compartilha é sempre o dono da câmera.</p>' + grade(True))),
+ ("t1a", tela('<div class="eb">Segurança colaborativa</div><h1>Na sua rua já tem <span>câmera.</span></h1><p>Mas cada uma olha só para o próprio portão.</p>' + grade(False))),
+ ("t1b", tela('<div class="eb">Segurança colaborativa</div><h1>As câmeras da sua rua, <span>numa rede só.</span></h1><p>Quem decide o que compartilha é sempre o dono da câmera.</p>' + grade(True))),
  ("t2", tela('<div class="eb">Como funciona</div><h1>Vizinhos acompanham <span>pelo celular.</span></h1><p>As câmeras compartilhadas num raio de 500 metros, ao vivo e com gravação.</p>'
              '<div class="raio"><i style="left:120px;top:90px"></i><i style="right:110px;top:160px"></i><i style="left:200px;bottom:110px"></i><i style="right:180px;bottom:80px"></i><i style="left:60px;top:300px"></i><b>500 m</b></div>')),
  ("t3", tela('<div class="eb">Duas plataformas white label</div><h1>O sistema e <span>o hardware.</span></h1><div class="duo">'
