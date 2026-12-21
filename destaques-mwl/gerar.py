@@ -1,6 +1,6 @@
-import asyncio, pathlib
+import asyncio, os, pathlib
 from playwright.async_api import async_playwright
-B=pathlib.Path(__file__).resolve().parent; LOGO="file://"+str(B.parent/"social-mwl"/"logo.png")
+B=pathlib.Path(__file__).resolve().parent; LOGO="../brand/mwl/mwl-simbolo-800.png"
 I={
 "users":'<path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>',
 "cctv":'<path d="M16.75 12h3.632a1 1 0 0 1 .894 1.447l-2.034 4.069a1 1 0 0 1-1.708.134l-2.124-2.97"/><path d="M17.106 9.053a1 1 0 0 1 .447 1.341l-3.106 6.211a1 1 0 0 1-1.342.447L3.61 12.3a2.92 2.92 0 0 1-1.3-3.91L3.69 5.6a2.92 2.92 0 0 1 3.92-1.3z"/><path d="M2 19h3.76a2 2 0 0 0 1.8-1.1L9 15"/><path d="M2 21v-4"/><path d="M7 9h.01"/>',
@@ -18,35 +18,44 @@ D=[
 ("apep","heart","Parte do lucro vai para a <span>APEP Brasil</span>","Associação Poder Emana do Povo: associação civil sem fins lucrativos e apartidária que fiscaliza a gestão pública com dados auditáveis.",["Parte do lucro do MWL.camera e do ODL.camera é doada à APEP","É o povo pelo povo","Saiba mais em apepbrasil.org"]),
 ("contato","chat","Fale com <span>a gente</span>","Quer a sua rua na rede? Encontre um integrador perto de você.",["Direct aqui do Instagram","WhatsApp (11) 4283-7330","mwl.camera"]),
 ]
-CAPA="""<!doctype html><html><head><meta charset="utf-8"><style>*{margin:0}body{width:1080px;height:1920px;background:radial-gradient(70% 45% at 50% 50%,#1e3a8a 0%,#0b1120 70%);display:flex;align-items:center;justify-content:center}
-.c{width:640px;height:640px;border-radius:50%;background:linear-gradient(145deg,#3b82f6,#1d4ed8 55%,#6d28d9);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 14px rgba(143,180,255,.5)}</style></head><body><div class="c">{ICON}</div></body></html>"""
-STORY="""<!doctype html><html><head><meta charset="utf-8"><style>
-*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;background:radial-gradient(120% 70% at 85% 0%,#1e3a8a 0%,#0b1120 58%);font-family:Inter;color:#f8fafc;position:relative}
-.bar{position:absolute;top:0;left:0;right:0;height:12px;background:linear-gradient(90deg,#3b82f6,#7c3aed)}
+FONTES=os.path.relpath(B.parent/"brand"/"mwl"/"fontes"/"fontes.css",B)
+# Visual do mwl.seg.br: papel #F5F7F9, tinta #0E1A28, cinza #5B6878, linha #DFE5EB, azul #1E5DA6,
+# azul-esc #11325A, azul-claro #E6EEF8, sinal #E8A23A, raio 28px, Bricolage Grotesque + Figtree.
+ROOT=":root{--papel:#F5F7F9;--tinta:#0E1A28;--cinza:#5B6878;--linha:#DFE5EB;--azul:#1E5DA6;--azul-esc:#11325A;--azul-claro:#E6EEF8;--sinal:#E8A23A;--raio:28px}"
+SETA='<svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>'
+CAPA="""<!doctype html><html><head><meta charset="utf-8"><style>"""+ROOT+"""*{margin:0}body{width:1080px;height:1920px;background:var(--papel);display:flex;align-items:center;justify-content:center}
+.c{width:660px;height:660px;border-radius:50%;background:var(--azul-esc);display:flex;align-items:center;justify-content:center;box-shadow:0 0 0 18px var(--azul-claro);position:relative}
+.c:after{content:"";position:absolute;right:92px;top:92px;width:46px;height:46px;border-radius:50%;background:var(--sinal);box-shadow:0 0 0 12px rgba(232,162,58,.28)}</style></head><body><div class="c">{ICON}</div></body></html>"""
+STORY="""<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="{FONTES}"><style>"""+ROOT+"""
+*{margin:0;padding:0;box-sizing:border-box}body{width:1080px;height:1920px;background:var(--papel);font-family:Figtree,sans-serif;color:var(--tinta);position:relative;overflow:hidden}
+.raio{position:absolute;right:-230px;top:-200px;width:760px;height:760px;border-radius:50%;border:4px dashed var(--azul);background:rgba(30,93,166,.07)}
+.raio:after{content:"";position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-20px;border-radius:50%;background:var(--sinal);box-shadow:0 0 0 14px rgba(232,162,58,.28)}
 .w{position:absolute;left:90px;right:90px;top:250px;bottom:370px;display:flex;flex-direction:column}.w>*{flex-shrink:0}
-.marca{display:flex;align-items:center;gap:22px;margin-bottom:60px}.marca img{width:110px;filter:drop-shadow(0 0 18px rgba(59,130,246,.6))}.marca b{font-size:48px;font-weight:800}
-.ic{width:170px;height:170px;border-radius:44px;background:linear-gradient(145deg,#3b82f6,#6d28d9);display:flex;align-items:center;justify-content:center;margin-bottom:44px}
-h1{font-family:'Inter Display';font-weight:800;font-size:92px;line-height:1.04;letter-spacing:-1.5px;margin-bottom:32px}h1 span{color:#8fb4ff}
-p{font-size:44px;line-height:1.4;color:#cbd5e1;margin-bottom:44px}
-ul{list-style:none;display:flex;flex-direction:column;gap:24px}
-li{font-size:40px;line-height:1.3;padding:26px 32px;background:#16213a;border:2px solid #24314f;border-left:10px solid #60a5fa;border-radius:22px;color:#eef2f7}
-.cta{margin-top:auto;padding-top:40px;font-size:40px;font-weight:700;color:#8fb4ff}
-</style></head><body><div class="bar"></div><div class="w"><div class="marca"><img src="{LOGO}"><b>MWL.camera</b></div><div class="ic">{ICON}</div><h1>{T}</h1><p>{P}</p><ul>{LI}</ul><div class="cta">{CTA}</div></div></body></html>"""
-PERFIL="""<!doctype html><html><head><meta charset="utf-8"><style>*{margin:0}body{width:1080px;height:1080px;background:radial-gradient(60% 60% at 50% 45%,#1e3a8a 0%,#0b1120 75%);display:flex;align-items:center;justify-content:center}
-img{width:780px;filter:drop-shadow(0 0 40px rgba(59,130,246,.55))}</style></head><body><img src="{LOGO}"></body></html>"""
+.marca{display:flex;align-items:center;gap:22px;margin-bottom:60px}.marca img{width:110px}.marca b{font-family:"Bricolage Grotesque";font-size:50px;font-weight:800;letter-spacing:-.5px;display:block;line-height:1}.marca small{display:block;font-size:26px;font-weight:600;color:var(--cinza);margin-top:8px}
+.ic{width:170px;height:170px;border-radius:var(--raio);background:var(--azul-claro);border:2px solid #cfdcee;display:flex;align-items:center;justify-content:center;margin-bottom:44px}
+h1{font-family:"Bricolage Grotesque";font-weight:800;font-size:96px;line-height:1.02;letter-spacing:-2px;margin-bottom:32px}h1 span{color:var(--azul)}
+p{font-size:44px;line-height:1.42;color:var(--cinza);margin-bottom:44px}
+ul{list-style:none;display:flex;flex-direction:column;gap:22px}
+li{font-size:40px;font-weight:500;line-height:1.3;padding:28px 34px 28px 78px;background:#fff;border:2px solid var(--linha);border-radius:var(--raio);position:relative}
+li:before{content:"";position:absolute;left:34px;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:var(--azul)}
+.cta{margin-top:auto;align-self:flex-start;display:flex;align-items:center;gap:22px;background:var(--azul-esc);color:#fff;border-radius:999px;padding:24px 26px 24px 44px;font-size:40px;font-weight:700}
+.cta i{width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center}
+</style></head><body><div class="raio"></div><div class="w"><div class="marca"><img src="{LOGO}"><div><b>MWL.camera</b><small>Segurança colaborativa</small></div></div><div class="ic">{ICON}</div><h1>{T}</h1><p>{P}</p><ul>{LI}</ul>{CTA}</div></body></html>"""
+PERFIL="""<!doctype html><html><head><meta charset="utf-8"><style>"""+ROOT+"""*{margin:0}body{width:1080px;height:1080px;background:var(--papel);display:flex;align-items:center;justify-content:center}
+img{width:760px}</style></head><body><img src="{LOGO}"></body></html>"""
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(executable_path="/usr/bin/google-chrome")
         pg=await b.new_page(viewport={"width":1080,"height":1920})
         for slug,ic,t,txt,itens in D:
-            for kind,h in [("capa",CAPA.replace("{ICON}",svg(ic,380,"#FFFFFF"))),
-                           ("story",STORY.replace("{LOGO}",LOGO).replace("{ICON}",svg(ic,100,"#FFFFFF")).replace("{T}",t).replace("{P}",txt).replace("{LI}","".join(f"<li>{x}</li>" for x in itens)).replace("{CTA}","Fale com a gente pelo direct" if slug!="contato" else ""))]:
+            for kind,h in [("capa",CAPA.replace("{ICON}",svg(ic,360,"#FFFFFF"))),
+                           ("story",STORY.replace("{FONTES}",FONTES).replace("{LOGO}",LOGO).replace("{ICON}",svg(ic,100,"#1E5DA6")).replace("{T}",t).replace("{P}",txt).replace("{LI}","".join(f"<li>{x}</li>" for x in itens)).replace("{CTA}",f'<div class="cta">Fale com a gente pelo direct<i>{SETA}</i></div>' if slug!="contato" else ""))]:
                 f=B/f"{kind}-{slug}.html"; f.write_text(h,encoding="utf-8")
                 await pg.goto("file://"+str(f)); await pg.evaluate("document.fonts.ready"); await pg.wait_for_timeout(120)
                 await pg.screenshot(path=str(B/f"{kind}-{slug}.jpg"),type="jpeg",quality=92)
         pp=await b.new_page(viewport={"width":1080,"height":1080})
         f=B/"perfil.html"; f.write_text(PERFIL.replace("{LOGO}",LOGO),encoding="utf-8")
-        await pp.goto("file://"+str(f)); await pp.wait_for_timeout(150)
+        await pp.goto("file://"+str(f)); await pp.evaluate("document.fonts.ready"); await pp.wait_for_timeout(150)
         await pp.screenshot(path=str(B/"perfil.jpg"),type="jpeg",quality=95)
         await b.close()
 asyncio.run(main())
