@@ -11,8 +11,8 @@ I={
 }
 def svg(k,size,color): return f'<svg width="{size}" height="{size}" viewBox="0 0 24 24" fill="none" stroke="{color}" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">{I[k]}</svg>'
 D=[
-("como-funciona","cctv","Como <span>funciona</span>","Segurança colaborativa, rua por rua.",["As câmeras que você já tem entram na plataforma","Ao vivo e gravações, no celular e na web","Ocorrências chegam com a gravação anexada"]),
-("vizinhos","users","Raio de <span>500 m</span>","Cada participante vê as câmeras compartilhadas perto do seu endereço.",["Moradores, comércios e condomínios juntos","A rede cresce a cada câmera nova","A rua inteira acompanha junto"]),
+("como-funciona","cctv","Como <span>funciona</span>","Segurança colaborativa, rua por rua.",["As câmeras que você já tem entram na plataforma","Ao vivo e gravações, no celular e na web","Ocorrências chegam ao integrador e às forças de segurança, com a gravação anexada"]),
+("vizinhos","users","Raio de <span>500 m</span>","Cada participante vê as câmeras compartilhadas perto do seu endereço.",["Moradores, comércios e condomínios juntos","A rede cresce a cada câmera nova","Os vizinhos acompanham as câmeras compartilhadas"]),
 ("forcas-de-seguranca","shield","Forças de <span>segurança</span>","As polícias e a Guarda Civil que aderirem veem as ocorrências no painel delas, sem custo.",["Cada comando vê só a sua área","Todo acesso fica registrado","Integração com o Muralha Paulista e o Smart Sampa"]),
 ("integradores","handshake","Para <span>integradores</span>","Sistema e hardware white label com a sua marca.",["MWL.camera: o sistema","ODL.camera: o hardware","Você fica com o cliente e com a receita"]),
 ("apep","heart","Parte do lucro vai para a <span>APEP Brasil</span>","Associação Poder Emana do Povo: associação civil sem fins lucrativos e apartidária que fiscaliza a gestão pública com dados auditáveis.",["Parte do lucro do MWL.camera e do ODL.camera é doada à APEP","É o povo pelo povo","Saiba mais em apepbrasil.org"]),
@@ -31,16 +31,18 @@ STORY="""<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet"
 .raio{position:absolute;right:-230px;top:-200px;width:760px;height:760px;border-radius:50%;border:4px dashed var(--azul);background:rgba(30,93,166,.07)}
 .raio:after{content:"";position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-20px;border-radius:50%;background:var(--sinal);box-shadow:0 0 0 14px rgba(232,162,58,.28)}
 .w{position:absolute;left:90px;right:90px;top:250px;bottom:370px;display:flex;flex-direction:column}.w>*{flex-shrink:0}
-.marca{display:flex;align-items:center;gap:22px;margin-bottom:60px}.marca img{width:110px}.marca b{font-family:"Bricolage Grotesque";font-size:50px;font-weight:800;letter-spacing:-.5px;display:block;line-height:1}.marca small{display:block;font-size:26px;font-weight:600;color:var(--cinza);margin-top:8px}
-.ic{width:170px;height:170px;border-radius:var(--raio);background:var(--azul-claro);border:2px solid #cfdcee;display:flex;align-items:center;justify-content:center;margin-bottom:44px}
-h1{font-family:"Bricolage Grotesque";font-weight:800;font-size:96px;line-height:1.02;letter-spacing:-2px;margin-bottom:32px}h1 span{color:var(--azul)}
-p{font-size:44px;line-height:1.42;color:var(--cinza);margin-bottom:44px}
+.marca{display:flex;align-items:center;gap:22px;margin-bottom:50px}.marca img{width:110px}.marca b{font-family:"Bricolage Grotesque";font-size:50px;font-weight:800;letter-spacing:-.5px;display:block;line-height:1}.marca small{display:block;font-size:26px;font-weight:600;color:var(--cinza);margin-top:8px}
+.ic{width:170px;height:170px;border-radius:var(--raio);background:var(--azul-claro);border:2px solid #cfdcee;display:flex;align-items:center;justify-content:center;margin-bottom:40px}
+h1{font-family:"Bricolage Grotesque";font-weight:800;font-size:90px;line-height:1.02;letter-spacing:-2px;margin-bottom:28px}h1 span{color:var(--azul)}
+p{font-size:42px;line-height:1.4;color:var(--cinza);margin-bottom:40px}
 ul{list-style:none;display:flex;flex-direction:column;gap:22px}
 li{font-size:40px;font-weight:500;line-height:1.3;padding:28px 34px 28px 78px;background:#fff;border:2px solid var(--linha);border-radius:var(--raio);position:relative}
 li:before{content:"";position:absolute;left:34px;top:50%;width:18px;height:18px;margin-top:-9px;border-radius:50%;background:var(--azul)}
 .cta{margin-top:auto;align-self:flex-start;display:flex;align-items:center;gap:22px;background:var(--azul-esc);color:#fff;border-radius:999px;padding:24px 26px 24px 44px;font-size:40px;font-weight:700}
 .cta i{width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.16);display:flex;align-items:center;justify-content:center}
-</style></head><body><div class="raio"></div><div class="w"><div class="marca"><img src="{LOGO}"><div><b>MWL.camera</b><small>Segurança colaborativa</small></div></div><div class="ic">{ICON}</div><h1>{T}</h1><p>{P}</p><ul>{LI}</ul>{CTA}</div></body></html>"""
+ul{margin-bottom:40px}
+.s-apep .marca{margin-bottom:40px}.s-apep .ic{width:140px;height:140px;margin-bottom:32px}.s-apep h1{font-size:76px;margin-bottom:24px}.s-apep p{font-size:36px;margin-bottom:32px}.s-apep li{font-size:36px;padding:22px 30px 22px 72px}.s-apep ul{gap:18px}
+</style></head><body class="s-{SLUG}"><div class="raio"></div><div class="w"><div class="marca"><img src="{LOGO}"><div><b>MWL.camera</b><small>Segurança colaborativa</small></div></div><div class="ic">{ICON}</div><h1>{T}</h1><p>{P}</p><ul>{LI}</ul>{CTA}</div></body></html>"""
 PERFIL="""<!doctype html><html><head><meta charset="utf-8"><style>"""+ROOT+"""*{margin:0}body{width:1080px;height:1080px;background:var(--papel);display:flex;align-items:center;justify-content:center}
 img{width:760px}</style></head><body><img src="{LOGO}"></body></html>"""
 async def main():
@@ -49,10 +51,13 @@ async def main():
         pg=await b.new_page(viewport={"width":1080,"height":1920})
         for slug,ic,t,txt,itens in D:
             for kind,h in [("capa",CAPA.replace("{ICON}",svg(ic,360,"#FFFFFF"))),
-                           ("story",STORY.replace("{FONTES}",FONTES).replace("{LOGO}",LOGO).replace("{ICON}",svg(ic,100,"#1E5DA6")).replace("{T}",t).replace("{P}",txt).replace("{LI}","".join(f"<li>{x}</li>" for x in itens)).replace("{CTA}",f'<div class="cta">Fale com a gente pelo direct<i>{SETA}</i></div>' if slug!="contato" else ""))]:
+                           ("story",STORY.replace("{SLUG}",slug).replace("{FONTES}",FONTES).replace("{LOGO}",LOGO).replace("{ICON}",svg(ic,100,"#1E5DA6")).replace("{T}",t).replace("{P}",txt).replace("{LI}","".join(f"<li>{x}</li>" for x in itens)).replace("{CTA}",f'<div class="cta">Fale com a gente pelo direct<i>{SETA}</i></div>' if slug!="contato" else ""))]:
                 f=B/f"{kind}-{slug}.html"; f.write_text(h,encoding="utf-8")
                 await pg.goto("file://"+str(f)); await pg.evaluate("document.fonts.ready"); await pg.wait_for_timeout(120)
                 await pg.screenshot(path=str(B/f"{kind}-{slug}.jpg"),type="jpeg",quality=92)
+                if kind=="story":
+                    fim=await pg.evaluate("Math.max(...[...document.querySelectorAll('.w *')].map(e=>e.getBoundingClientRect().bottom))")
+                    print(f"story-{slug}: conteúdo termina em y={fim:.0f} (limite 1550)")
         pp=await b.new_page(viewport={"width":1080,"height":1080})
         f=B/"perfil.html"; f.write_text(PERFIL.replace("{LOGO}",LOGO),encoding="utf-8")
         await pp.goto("file://"+str(f)); await pp.evaluate("document.fonts.ready"); await pp.wait_for_timeout(150)

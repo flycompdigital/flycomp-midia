@@ -49,9 +49,11 @@ def tela(corpo, marca=True, extra=""):
 CAMS = [("Casa 12", "casa", "18:42:07"), ("Padaria", "padaria", "18:42:07"), ("Condomínio", "condominio", "18:42:08"), ("Mercadinho", "mercadinho", "18:42:08")]
 def grade(ligada):
     cams = "".join(f'<div class="cam{"" if ligada else " off"}" style="background-image:url(cams/{f}.svg)"><span>{c}</span><em>21/11/2026 {h}</em></div>' for c, f, h in CAMS)
-    linhas = ('<svg class="lig" viewBox="0 0 900 708" preserveAspectRatio="none"><g stroke="#1E5DA6" stroke-width="7" stroke-dasharray="16 10" opacity=".9">'
-              '<line x1="218" y1="170" x2="682" y2="170"/><line x1="218" y1="538" x2="682" y2="538"/><line x1="218" y1="170" x2="218" y2="538"/>'
-              '<line x1="682" y1="170" x2="682" y2="538"/></g><g fill="#E8A23A"><circle cx="218" cy="170" r="14"/><circle cx="682" cy="170" r="14"/><circle cx="218" cy="538" r="14"/><circle cx="682" cy="538" r="14"/></g></svg>') if ligada else ""
+    # Linhas só nos vãos entre as câmeras (não cruzam nomes, letreiros nem horário).
+    linhas = ('<svg class="lig" viewBox="0 0 900 668" preserveAspectRatio="none"><g stroke="#1E5DA6" stroke-width="7" stroke-dasharray="16 10" stroke-linecap="round">'
+              '<line x1="450" y1="30" x2="450" y2="638"/><line x1="30" y1="334" x2="870" y2="334"/></g>'
+              '<g fill="#1E5DA6"><circle cx="450" cy="160" r="12"/><circle cx="450" cy="508" r="12"/><circle cx="218" cy="334" r="12"/><circle cx="682" cy="334" r="12"/></g>'
+              '<circle cx="450" cy="334" r="18" fill="#E8A23A" stroke="#F5F7F9" stroke-width="6"/></svg>') if ligada else ""
     return f'<div class="grid">{cams}{linhas}</div>'
 
 TELAS = [
@@ -63,7 +65,7 @@ TELAS = [
              '<div class="pl"><img src="mwl-logo.png"><div><small>Sistema</small><b>Plataforma MWL</b></div></div>'
              '<div class="pl"><img src="lince.png" style=""><div><small>Hardware</small><b>Totem Olho de Lince</b></div></div></div>')),
  ("t4", tela('<div class="eb">Na ocorrência</div><h1>A gravação chega <span>junto.</span></h1>'
-             '<div class="oc"><b>● Ocorrência registrada</b><div class="cam gr" style="background-image:url(cams/casa.svg);height:260px;margin:18px 0"><span>Casa 12 · gravação anexada</span><em>21/11/2026 18:42:07</em></div>Com local, hora e a gravação, para quem está perto.</div>'
+             '<div class="oc"><b>● Ocorrência registrada</b><div class="cam gr" style="background-image:url(cams/casa.svg);height:260px;margin:18px 0"><span>Casa 12 · gravação anexada</span><em>21/11/2026 18:42:07</em></div>Com local, hora e a gravação, para o integrador e as forças de segurança.</div>'
              '<div class="painel"><b>Painel das forças de segurança</b>As polícias e a Guarda Civil da região que aderirem veem as ocorrências no painel delas, sem custo.</div>')),
  ("t5", tela('<img class="logo" src="mwl-logo.png" style="align-self:center"><h1 style="text-align:center;font-size:88px">A sua rua vigiada <span>por quem mora nela.</span></h1>'
              '<img class="qr" src="qr.svg"><div class="url">mwl.camera</div><p style="font-size:42px">Encontre um integrador na sua região.</p><p style="font-size:34px;margin-top:22px">Em emergência, ligue 190.</p>', marca=False, extra="fim")
