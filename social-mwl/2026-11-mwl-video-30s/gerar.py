@@ -3,52 +3,57 @@ Gera as telas em HTML, renderiza com Playwright e monta com ffmpeg (zoom suave +
 import asyncio, pathlib, subprocess
 
 D = pathlib.Path(__file__).parent.resolve()
+# Visual do mwl.seg.br: papel #F5F7F9, tinta #0E1A28, cinza #5B6878, linha #DFE5EB, azul #1E5DA6,
+# azul-esc #11325A, azul-claro #E6EEF8, sinal #E8A23A, raio 28px, Bricolage Grotesque + Figtree.
 CSS = """
+:root{--papel:#F5F7F9;--tinta:#0E1A28;--cinza:#5B6878;--linha:#DFE5EB;--azul:#1E5DA6;--azul-esc:#11325A;--azul-claro:#E6EEF8;--sinal:#E8A23A;--raio:28px}
 *{margin:0;padding:0;box-sizing:border-box}
-body{width:1080px;height:1920px;font-family:Inter,sans-serif;color:#f8fafc;background:radial-gradient(110% 60% at 85% 0%,#1e3a8a 0%,#0b1120 62%);position:relative;overflow:hidden}
+body{width:1080px;height:1920px;font-family:Figtree,sans-serif;color:var(--tinta);background:var(--papel);position:relative;overflow:hidden}
 .w{position:absolute;left:90px;right:90px;top:260px;bottom:420px;display:flex;flex-direction:column;justify-content:center}
-.eb{font-size:34px;font-weight:800;letter-spacing:5px;color:#93c5fd;text-transform:uppercase}
-h1{font-family:'Inter Display',Inter;font-weight:900;font-size:112px;line-height:1.04;letter-spacing:-1.5px;margin-top:22px}
-h1 span{color:#8fb4ff}
-p{font-size:48px;line-height:1.42;color:#cbd5e1;margin-top:28px}
+.eb{align-self:flex-start;font-size:32px;font-weight:700;letter-spacing:.5px;color:var(--azul);background:var(--azul-claro);border:2px solid #cfdcee;padding:12px 28px;border-radius:999px}
+h1{font-family:"Bricolage Grotesque";font-weight:800;font-size:102px;line-height:1.02;letter-spacing:-2.5px;margin-top:24px}
+h1 span{color:var(--azul)}
+p{font-size:48px;line-height:1.42;color:var(--cinza);margin-top:28px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:60px;position:relative}
-.cam{height:340px;border-radius:26px;background:#111a2e center/cover no-repeat;border:2px solid #24314f;position:relative;padding:20px;font-size:30px;font-weight:700;color:#fff;overflow:hidden;filter:saturate(.7) contrast(1.05)}
-.cam:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.55),transparent 35%,transparent 70%,rgba(0,0,0,.55)),repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 2px,transparent 2px 4px);pointer-events:none}
+.cam{height:320px;border-radius:var(--raio);background:#1b2633 center/cover no-repeat;border:6px solid #fff;box-shadow:0 18px 40px rgba(14,26,40,.14);position:relative;padding:20px;font-size:30px;font-weight:700;color:#fff;overflow:hidden;filter:saturate(.8) contrast(1.05)}
+.cam:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.5),transparent 35%,transparent 70%,rgba(0,0,0,.5)),repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 2px,transparent 2px 4px);pointer-events:none}
 .cam span{position:relative;z-index:2}.cam em{position:absolute;left:18px;bottom:14px;font-style:normal;font-family:monospace;font-size:22px;color:#e5e7eb;z-index:2}
-.cam:after{content:"● AO VIVO";position:absolute;right:16px;top:16px;z-index:3;background:#dc2626;color:#fff;font-size:20px;font-weight:800;padding:6px 12px;border-radius:8px}
-.cam.off{filter:grayscale(1) brightness(.55)}.cam.gr:after{content:"● GRAVAÇÃO";background:#b45309}.cam.off:after{content:"SOZINHA";background:#334155}
+.cam:after{content:"● AO VIVO";position:absolute;right:16px;top:16px;z-index:3;background:#C62828;color:#fff;font-size:20px;font-weight:800;padding:6px 12px;border-radius:999px}
+.cam.off{filter:grayscale(1) brightness(.6)}.cam.gr:after{content:"● GRAVAÇÃO";background:var(--sinal);color:var(--tinta)}.cam.off:after{content:"SOZINHA";background:var(--cinza)}
 svg.lig{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
-.raio{width:600px;height:600px;flex-shrink:0;border-radius:50%;border:4px dashed #60a5fa;margin:60px auto 0;position:relative;background:radial-gradient(circle,rgba(59,130,246,.18),transparent 70%)}
-.raio i{position:absolute;width:44px;height:44px;border-radius:50%;background:#60a5fa;box-shadow:0 0 30px #60a5fa}
-.raio b{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);font-size:64px;font-weight:900}
+.raio{width:600px;height:600px;flex-shrink:0;border-radius:50%;border:4px dashed var(--azul);margin:60px auto 0;position:relative;background:rgba(30,93,166,.08)}
+.raio i{position:absolute;width:44px;height:44px;border-radius:50%;background:var(--azul);box-shadow:0 0 0 10px rgba(30,93,166,.18)}
+.raio:after{content:"";position:absolute;left:50%;top:50%;width:40px;height:40px;margin:-20px;border-radius:50%;background:var(--sinal);box-shadow:0 0 0 14px rgba(232,162,58,.3)}
+.raio b{position:absolute;right:-20px;top:50%;transform:translate(60%,-50%);font:700 46px Figtree;background:var(--azul);color:#fff;padding:10px 26px;border-radius:999px;white-space:nowrap}
 .duo{display:grid;gap:30px;margin-top:50px}
-.pl{display:flex;gap:40px;align-items:center;background:#16213a;border:2px solid #24314f;border-radius:34px;padding:44px}
-.pl img{width:220px;height:220px;object-fit:contain}
-.pl small{display:block;font-size:26px;font-weight:800;letter-spacing:3px;color:#93c5fd;text-transform:uppercase}
-.pl b{display:block;font-size:60px;margin-top:6px}
-.oc{background:#2a0f14;border:2px solid #7f1d1d;border-radius:30px;padding:44px;margin-top:60px;font-size:44px;line-height:1.4}
-.oc b{color:#fca5a5;display:block;font-size:48px;margin-bottom:8px}
-.painel{background:#16213a;border:2px solid #24314f;border-left:10px solid #34d399;border-radius:28px;padding:44px;margin-top:34px;font-size:42px;line-height:1.42;color:#cbd5e1}
-.painel b{display:block;color:#6ee7b7;font-size:46px;margin-bottom:6px}
+.pl{display:flex;gap:40px;align-items:center;background:#fff;border:2px solid var(--linha);border-radius:var(--raio);padding:44px;box-shadow:0 18px 40px rgba(14,26,40,.06)}
+.pl img{width:220px;height:220px;object-fit:contain;background:var(--azul-esc);border-radius:var(--raio);padding:22px;flex-shrink:0}
+.pl small{display:block;font-size:28px;font-weight:700;color:var(--azul)}
+.pl b{display:block;font-family:"Bricolage Grotesque";font-weight:700;font-size:62px;letter-spacing:-1px;line-height:1.05;margin-top:6px}
+.oc{background:#fff;border:2px solid var(--linha);border-left:12px solid var(--sinal);border-radius:var(--raio);padding:40px 44px;margin-top:44px;font-size:42px;line-height:1.4;color:var(--cinza)}
+.oc b{color:#B06A10;display:block;font-size:48px;margin-bottom:8px}
+.painel{background:var(--azul-esc);border-radius:var(--raio);padding:44px;margin-top:34px;font-size:42px;line-height:1.42;color:#DCE6F2}
+.painel b{display:block;color:#fff;font-family:"Bricolage Grotesque";font-weight:700;font-size:50px;letter-spacing:-.5px;margin-bottom:8px}
 .fim{align-items:center;text-align:center}
 .fim img.logo{width:240px}
-.qr{width:360px;height:360px;flex-shrink:0;background:#fff;border-radius:24px;padding:16px;margin:40px auto 0}
-.url{font-size:76px;font-weight:900;color:#8fb4ff;margin-top:26px}
-.l190{position:absolute;left:90px;right:90px;bottom:430px;text-align:center;font-size:36px;color:#94a3b8}
-.marca{position:absolute;left:90px;top:130px;display:flex;align-items:center;gap:18px;font-size:34px;font-weight:800}
+.qr{width:360px;height:360px;flex-shrink:0;background:#fff;border:2px solid var(--linha);border-radius:var(--raio);padding:16px;margin:40px auto 0}
+.url{font-family:"Bricolage Grotesque";font-size:80px;font-weight:800;letter-spacing:-1.5px;color:var(--azul);margin-top:26px}
+.l190{position:absolute;left:90px;right:90px;bottom:430px;text-align:center;font-size:36px;color:var(--cinza)}
+.marca{position:absolute;left:90px;top:130px;display:flex;align-items:center;gap:18px;font-family:"Bricolage Grotesque";font-size:38px;font-weight:800;letter-spacing:-.5px}
 .marca img{width:70px}
 """
-
 def tela(corpo, marca=True, extra=""):
     m = '<div class="marca"><img src="mwl-logo.png">MWL.camera</div>' if marca else ""
-    return f'<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><style>{CSS}</style></head><body>{m}<div class="w {extra}">{corpo}</div></body></html>'
+    return f'<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><link rel="stylesheet" href="../../brand/mwl/fontes/fontes.css"><style>{CSS}</style></head><body>{m}<div class="w {extra}">{corpo}</div></body></html>'
 
 CAMS = [("Casa 12", "casa", "18:42:07"), ("Padaria", "padaria", "18:42:07"), ("Condomínio", "condominio", "18:42:08"), ("Mercadinho", "mercadinho", "18:42:08")]
 def grade(ligada):
     cams = "".join(f'<div class="cam{"" if ligada else " off"}" style="background-image:url(cams/{f}.svg)"><span>{c}</span><em>21/11/2026 {h}</em></div>' for c, f, h in CAMS)
-    linhas = ('<svg class="lig" viewBox="0 0 900 708" preserveAspectRatio="none"><g stroke="#60a5fa" stroke-width="7" stroke-dasharray="16 10" opacity=".9">'
-              '<line x1="218" y1="170" x2="682" y2="170"/><line x1="218" y1="538" x2="682" y2="538"/><line x1="218" y1="170" x2="218" y2="538"/>'
-              '<line x1="682" y1="170" x2="682" y2="538"/></g><g fill="#60a5fa"><circle cx="218" cy="170" r="14"/><circle cx="682" cy="170" r="14"/><circle cx="218" cy="538" r="14"/><circle cx="682" cy="538" r="14"/></g></svg>') if ligada else ""
+    # Linhas só nos vãos entre as câmeras (não cruzam nomes, letreiros nem horário).
+    linhas = ('<svg class="lig" viewBox="0 0 900 668" preserveAspectRatio="none"><g stroke="#1E5DA6" stroke-width="7" stroke-dasharray="16 10" stroke-linecap="round">'
+              '<line x1="450" y1="30" x2="450" y2="638"/><line x1="30" y1="334" x2="870" y2="334"/></g>'
+              '<g fill="#1E5DA6"><circle cx="450" cy="160" r="12"/><circle cx="450" cy="508" r="12"/><circle cx="218" cy="334" r="12"/><circle cx="682" cy="334" r="12"/></g>'
+              '<circle cx="450" cy="334" r="18" fill="#E8A23A" stroke="#F5F7F9" stroke-width="6"/></svg>') if ligada else ""
     return f'<div class="grid">{cams}{linhas}</div>'
 
 TELAS = [
@@ -58,12 +63,12 @@ TELAS = [
              '<div class="raio"><i style="left:120px;top:90px"></i><i style="right:110px;top:160px"></i><i style="left:200px;bottom:110px"></i><i style="right:180px;bottom:80px"></i><i style="left:60px;top:300px"></i><b>500 m</b></div>')),
  ("t3", tela('<div class="eb">Duas plataformas white label</div><h1>O sistema e <span>o hardware.</span></h1><div class="duo">'
              '<div class="pl"><img src="mwl-logo.png"><div><small>Sistema</small><b>Plataforma MWL</b></div></div>'
-             '<div class="pl"><img src="lince.png" style="filter:drop-shadow(0 0 14px rgba(240,149,74,.5))"><div><small>Hardware</small><b>Totem Olho de Lince</b></div></div></div>')),
+             '<div class="pl"><img src="lince.png" style=""><div><small>Hardware</small><b>Totem Olho de Lince</b></div></div></div>')),
  ("t4", tela('<div class="eb">Na ocorrência</div><h1>A gravação chega <span>junto.</span></h1>'
-             '<div class="oc"><b>● Ocorrência registrada</b><div class="cam gr" style="background-image:url(cams/casa.svg);height:300px;margin:18px 0"><span>Casa 12 · gravação anexada</span><em>21/11/2026 18:42:07</em></div>Com local, hora e a gravação, para quem está perto.</div>'
+             '<div class="oc"><b>● Ocorrência registrada</b><div class="cam gr" style="background-image:url(cams/casa.svg);height:260px;margin:18px 0"><span>Casa 12 · gravação anexada</span><em>21/11/2026 18:42:07</em></div>Com local, hora e a gravação, para o integrador e as forças de segurança.</div>'
              '<div class="painel"><b>Painel das forças de segurança</b>As polícias e a Guarda Civil da região que aderirem veem as ocorrências no painel delas, sem custo.</div>')),
  ("t5", tela('<img class="logo" src="mwl-logo.png" style="align-self:center"><h1 style="text-align:center;font-size:88px">A sua rua vigiada <span>por quem mora nela.</span></h1>'
-             '<img class="qr" src="qr.svg"><div class="url">mwl.camera</div><p style="font-size:42px">Encontre um integrador na sua região.</p><p style="font-size:34px;color:#94a3b8;margin-top:22px">Em emergência, ligue 190.</p>', marca=False, extra="fim")
+             '<img class="qr" src="qr.svg"><div class="url">mwl.camera</div><p style="font-size:42px">Encontre um integrador na sua região.</p><p style="font-size:34px;margin-top:22px">Em emergência, ligue 190.</p>', marca=False, extra="fim")
           ),
 ]
 DUR = {"t1a": 3.5, "t1b": 4.5, "t2": 5.5, "t3": 5.5, "t4": 5.5, "t5": 5.5}
@@ -75,7 +80,7 @@ async def render():
         pg = await b.new_page(viewport={"width": 1080, "height": 1920})
         for nome, html in TELAS:
             f = D / f"{nome}.html"; f.write_text(html, encoding="utf-8")
-            await pg.goto(f.as_uri()); await pg.wait_for_timeout(500)
+            await pg.goto(f.as_uri()); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(500)
             await pg.screenshot(path=str(D / f"{nome}.png"))
         await b.close()
 
@@ -102,4 +107,6 @@ def montar():
 if __name__ == "__main__":
     from playwright.async_api import async_playwright
     asyncio.run(render())
+    # capa do reel = tela t1b
+    subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(D / "t1b.png"), "-q:v", "2", str(D / "reel-capa.jpg")], check=True)
     montar()
