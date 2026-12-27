@@ -6,5 +6,5 @@
 - `fonte/`: os dois lados como estão no canvas do Claude Design (Flyer integradores MWL (A6)), as imagens e o gerador do PDF (`python3 dc2pdf.py saida.pdf mapa.json frente.dc.html verso.dc.html`).
 
 Substitui o flyer antigo (feito no ChatGPT, 1.000 impressos em 19/12/2026), que prometia 51% também para CPF, falava em "teste" e "Cinturão Digital" e tinha o WhatsApp do Suporte.
-- Versão 10 × 14 cm (gráfica, medida final já cortada): `Flyer1-integradores-MWL-10x14.pdf` (100 × 140 mm); gerador `fonte/dc2pdf_10x14.py` (`python3 dc2pdf_10x14.py saida.pdf 0 mapa.json frente.dc.html verso.dc.html`).
+- Versão 15 × 20 cm (gráfica, medida final já cortada): `Flyer1-integradores-MWL-15x20.pdf`; gerador `fonte/dc2pdf_tamanho.py` (`python3 dc2pdf_tamanho.py saida.pdf 150 200 0 mapa.json frente.dc.html verso.dc.html`). A versão 10 × 14 cm deixou de existir. Fundo claro: sem sangria. Peça à gráfica para converter para CMYK.
 - Versão 15 × 20 cm (gráfica, medida final): `Flyer1-integradores-MWL-15x20.pdf`; gerador `fonte/dc2pdf_tamanho.py` (`python3 dc2pdf_tamanho.py saida.pdf 150 200 0 mapa.json frente.dc.html verso.dc.html`, qualquer tamanho).
