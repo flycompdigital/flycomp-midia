@@ -7,3 +7,4 @@
 
 Substitui o flyer antigo (feito no ChatGPT, 1.000 impressos em 19/12/2026), que prometia 51% também para CPF, falava em "teste" e "Cinturão Digital" e tinha o WhatsApp do Suporte.
 - Versão 10 × 14 cm (gráfica, medida final já cortada): `Flyer1-integradores-MWL-10x14.pdf` (100 × 140 mm); gerador `fonte/dc2pdf_10x14.py` (`python3 dc2pdf_10x14.py saida.pdf 0 mapa.json frente.dc.html verso.dc.html`).
+- Versão 15 × 20 cm (gráfica, medida final): `Flyer1-integradores-MWL-15x20.pdf`; gerador `fonte/dc2pdf_tamanho.py` (`python3 dc2pdf_tamanho.py saida.pdf 150 200 0 mapa.json frente.dc.html verso.dc.html`, qualquer tamanho).
