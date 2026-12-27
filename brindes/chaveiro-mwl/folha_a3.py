@@ -6,7 +6,7 @@ from reportlab.lib.units import mm
 from reportlab.lib.pagesizes import A3
 from reportlab.lib.colors import CMYKColorSep, Color
 from PIL import Image
-from gerar import hex_path, trim
+from gerar import hex_path, trim, FUNDO
 
 CUT = CMYKColorSep(0, 1, 0, 0, spotName='CutContour', density=1)
 ARTE = {'MWL': ('_MWL.png', 23.0 / 34, 1.0 / 34), 'ODL': ('_ODL.png', 22.5 / 34, -0.6 / 34)}  # altura da arte e deslocamento, proporcionais à altura do hexágono
@@ -17,7 +17,7 @@ c.setTitle('Chaveiros MWL e ODL: folha A3 de teste de vinil')
 def adesivo(nome, alto_mm, cx, cy):
     R = alto_mm / 2 * mm; arq, fa, fd = ARTE[nome]
     w, h = Image.open(arq).size; dh = alto_mm * fa * mm; dw = w * dh / h
-    c.setFillColor(Color(1, 1, 1)); c.drawPath(hex_path(c, R + 1.155 * mm, cx, cy, 1.5 * mm * alto_mm / 34), fill=1, stroke=0)
+    c.setFillColor(Color(*FUNDO[nome])); c.drawPath(hex_path(c, R + 1.155 * mm, cx, cy, 1.5 * mm * alto_mm / 34), fill=1, stroke=0)
     c.drawImage(arq, cx - dw / 2, cy - dh / 2 - alto_mm * fd * mm, dw, dh, mask='auto')
     c.setStrokeColor(CUT); c.setLineWidth(0.25); c.drawPath(hex_path(c, R, cx, cy, 1.5 * mm * alto_mm / 34), fill=0, stroke=1)
 
