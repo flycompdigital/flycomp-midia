@@ -1,9 +1,9 @@
 # Flyer 1: integradores MWL.camera (A6, frente e verso)
 
 - `Flyer1-integradores-MWL-A6.pdf`: arquivo para a gráfica, 105 × 148 mm, 2 páginas (frente e verso), sem sangria.
-- QR code: `https://mwl.camera/flyer1` (vai para mwl.camera/integradores com a origem do flyer, para contar os leads).
+- QR code: `https://mwl.camera/integradores` (o campo "Qual loja ou quem te indicou?" aparece sempre no formulário).
 - Contato: WhatsApp (11) 4283-7330.
 - `fonte/`: os dois lados como estão no canvas do Claude Design (Flyer integradores MWL (A6)), as imagens e o gerador do PDF (`python3 dc2pdf.py saida.pdf mapa.json frente.dc.html verso.dc.html`).
 
 Substitui o flyer antigo (feito no ChatGPT, 1.000 impressos em 19/12/2026), que prometia 51% também para CPF, falava em "teste" e "Cinturão Digital" e tinha o WhatsApp do Suporte.
-- Versão 10 × 14 cm (gráfica): `Flyer1-integradores-MWL-10x14.pdf` (100 × 140 mm) e `-10x14-sangria-3mm.pdf` (106 × 146 mm); gerador `fonte/dc2pdf_10x14.py`.
+- Versão 10 × 14 cm (gráfica, medida final já cortada): `Flyer1-integradores-MWL-10x14.pdf` (100 × 140 mm); gerador `fonte/dc2pdf_10x14.py` (`python3 dc2pdf_10x14.py saida.pdf 0 mapa.json frente.dc.html verso.dc.html`).
