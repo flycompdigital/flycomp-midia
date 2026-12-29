@@ -1,0 +1,29 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: L,Inter Display,76,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,6,2,2,90,90,430,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.25,0:00:02.48,L,,0,0,0,,Um computador ligado a um aparelho
+Dialogue: 0,0:00:02.43,0:00:03.38,L,,0,0,0,,de radioterapia
+Dialogue: 0,0:00:03.33,0:00:06.23,L,,0,0,0,,num hospital de Campinas
+Dialogue: 0,0:00:06.18,0:00:07.55,L,,0,0,0,,foi sequestrado.
+Dialogue: 0,0:00:07.50,0:00:08.82,L,,0,0,0,,O aparelho parou.
+Dialogue: 0,0:00:08.77,0:00:10.00,L,,0,0,0,,E na sua empresa
+Dialogue: 0,0:00:09.95,0:00:12.63,L,,0,0,0,,quem vigia o computador que comanda
+Dialogue: 0,0:00:12.58,0:00:13.42,L,,0,0,0,,a máquina?
+Dialogue: 0,0:00:13.37,0:00:15.09,L,,0,0,0,,Separe ele da rede comum
+Dialogue: 0,0:00:15.04,0:00:18.18,L,,0,0,0,,e tenha cópia de segurança testada.
+Dialogue: 0,0:00:18.13,0:00:18.86,L,,0,0,0,,Na FlyComp
+Dialogue: 0,0:00:18.81,0:00:20.97,L,,0,0,0,,o Vision XDR by Vigilant vigia
+Dialogue: 0,0:00:20.92,0:00:22.78,L,,0,0,0,,suas máquinas 24 horas
+Dialogue: 0,0:00:22.73,0:00:23.93,L,,0,0,0,,e o Vision MDR coloca
+Dialogue: 0,0:00:23.88,0:00:27.44,L,,0,0,0,,um analista para responder ao incidente.
+Dialogue: 0,0:00:27.39,0:00:29.62,L,,0,0,0,,Peça seu teste gratuito do Vision XDR.
+Dialogue: 0,0:00:29.57,0:00:32.22,L,,0,0,0,,Fale com a gente pelo direct.
